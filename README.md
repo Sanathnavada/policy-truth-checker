@@ -94,7 +94,7 @@ The system deliberately favors conservative, explainable verdicts over aggressiv
 
 **Where it gets it wrong.** The checker is conservative: it rarely labels an ungrounded claim as supported, but it can miss valid paraphrases and contradictions worded very differently from the policy, and it leaves those for review.
 
-If I could change one thing first, it would be the evaluation data: independently labeled examples from real policies. Given more time, I would evolve it in these directions:
+If I could change one thing first, it would be a selective LLM verification step (the third item below) for the claims both layers still leave for review, judged on whether it resolves them without introducing a single false `SUPPORTED`. Given more time, I would evolve it in these directions:
 
 - **Claim decomposition and contextual reasoning:** improve atomic claim extraction, condition recognition and verification against evidence spread across multiple policy sections.
 - **Question-aware evaluation:** add dedicated relevance and completeness assessment to distinguish off-topic assertions, missing information, unsupported additions and factual contradictions.
