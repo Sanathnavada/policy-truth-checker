@@ -1,0 +1,4 @@
+# Optional Phase 1.2 CPU inference. No PyTorch / Transformers / vector database.
+numpy==2.3.5
+onnxruntime==1.23.2
+tokenizers==0.23.3
