@@ -1,0 +1,301 @@
+{
+  "aggregate": {
+    "baseline": {
+      "total": 196,
+      "exact": 78,
+      "review": 93,
+      "support_precision": [
+        30,
+        30
+      ],
+      "support_recall": [
+        30,
+        90
+      ],
+      "contradiction_recall": [
+        19,
+        60
+      ],
+      "unsupported_recall": [
+        26,
+        37
+      ],
+      "mixed_recall": [
+        3,
+        9
+      ],
+      "false_support": [],
+      "matrix": {
+        "SUPPORTED": {
+          "SUPPORTED": 30,
+          "CONTRADICTED": 0,
+          "UNSUPPORTED": 17,
+          "MIXED": 0,
+          "NEEDS_REVIEW": 43
+        },
+        "CONTRADICTED": {
+          "SUPPORTED": 0,
+          "CONTRADICTED": 19,
+          "UNSUPPORTED": 8,
+          "MIXED": 0,
+          "NEEDS_REVIEW": 33
+        },
+        "UNSUPPORTED": {
+          "SUPPORTED": 0,
+          "CONTRADICTED": 0,
+          "UNSUPPORTED": 26,
+          "MIXED": 0,
+          "NEEDS_REVIEW": 11
+        },
+        "MIXED": {
+          "SUPPORTED": 0,
+          "CONTRADICTED": 0,
+          "UNSUPPORTED": 0,
+          "MIXED": 3,
+          "NEEDS_REVIEW": 6
+        }
+      }
+    },
+    "hybrid": {
+      "total": 196,
+      "exact": 102,
+      "review": 73,
+      "support_precision": [
+        48,
+        48
+      ],
+      "support_recall": [
+        48,
+        90
+      ],
+      "contradiction_recall": [
+        25,
+        60
+      ],
+      "unsupported_recall": [
+        26,
+        37
+      ],
+      "mixed_recall": [
+        3,
+        9
+      ],
+      "false_support": [],
+      "matrix": {
+        "SUPPORTED": {
+          "SUPPORTED": 48,
+          "CONTRADICTED": 0,
+          "UNSUPPORTED": 13,
+          "MIXED": 0,
+          "NEEDS_REVIEW": 29
+        },
+        "CONTRADICTED": {
+          "SUPPORTED": 0,
+          "CONTRADICTED": 25,
+          "UNSUPPORTED": 8,
+          "MIXED": 0,
+          "NEEDS_REVIEW": 27
+        },
+        "UNSUPPORTED": {
+          "SUPPORTED": 0,
+          "CONTRADICTED": 0,
+          "UNSUPPORTED": 26,
+          "MIXED": 0,
+          "NEEDS_REVIEW": 11
+        },
+        "MIXED": {
+          "SUPPORTED": 0,
+          "CONTRADICTED": 0,
+          "UNSUPPORTED": 0,
+          "MIXED": 3,
+          "NEEDS_REVIEW": 6
+        }
+      }
+    },
+    "improved": [
+      {
+        "id": 10,
+        "expected": "SUPPORTED",
+        "baseline": "NEEDS_REVIEW",
+        "hybrid": "SUPPORTED",
+        "claim": "A manager must approve business travel before an employee books it."
+      },
+      {
+        "id": 11,
+        "expected": "SUPPORTED",
+        "baseline": "NEEDS_REVIEW",
+        "hybrid": "SUPPORTED",
+        "claim": "Sick leave cannot be rolled over into next year."
+      },
+      {
+        "id": 14,
+        "expected": "SUPPORTED",
+        "baseline": "NEEDS_REVIEW",
+        "hybrid": "SUPPORTED",
+        "claim": "People Operations and the employee's manager must both approve work from another country in writing before travel."
+      },
+      {
+        "id": 15,
+        "expected": "SUPPORTED",
+        "baseline": "NEEDS_REVIEW",
+        "hybrid": "SUPPORTED",
+        "claim": "Remaining learning funds do not roll over to the following financial year."
+      },
+      {
+        "id": 25,
+        "expected": "CONTRADICTED",
+        "baseline": "NEEDS_REVIEW",
+        "hybrid": "CONTRADICTED",
+        "claim": "Employees may share company passwords with colleagues."
+      },
+      {
+        "id": "billing.1.3",
+        "expected": "SUPPORTED",
+        "baseline": "NEEDS_REVIEW",
+        "hybrid": "SUPPORTED",
+        "claim": "Ownership can be passed to a currently active administrator once their email address is confirmed."
+      },
+      {
+        "id": "billing.4.2",
+        "expected": "SUPPORTED",
+        "baseline": "UNSUPPORTED",
+        "hybrid": "SUPPORTED",
+        "claim": "Seat reductions lower the amount billed at the next renewal."
+      },
+      {
+        "id": "billing.6.3",
+        "expected": "CONTRADICTED",
+        "baseline": "NEEDS_REVIEW",
+        "hybrid": "CONTRADICTED",
+        "claim": "Monthly subscription fees are refundable after the invoice has been paid."
+      },
+      {
+        "id": "billing.7.1",
+        "expected": "SUPPORTED",
+        "baseline": "NEEDS_REVIEW",
+        "hybrid": "SUPPORTED",
+        "claim": "Administrators can download the shared workspace documents as a compressed archive."
+      },
+      {
+        "id": "billing.7.4",
+        "expected": "CONTRADICTED",
+        "baseline": "NEEDS_REVIEW",
+        "hybrid": "CONTRADICTED",
+        "claim": "The final export contains all billing records."
+      },
+      {
+        "id": "hotel.2.1",
+        "expected": "SUPPORTED",
+        "baseline": "NEEDS_REVIEW",
+        "hybrid": "SUPPORTED",
+        "claim": "Children younger than five can sleep in existing beds without an extra room charge."
+      },
+      {
+        "id": "hotel.2.3",
+        "expected": "SUPPORTED",
+        "baseline": "NEEDS_REVIEW",
+        "hybrid": "SUPPORTED",
+        "claim": "You must register an additional overnight guest at reception first."
+      },
+      {
+        "id": "hotel.4.1",
+        "expected": "SUPPORTED",
+        "baseline": "NEEDS_REVIEW",
+        "hybrid": "SUPPORTED",
+        "claim": "The guest receives no refund on a Saver rate if they cancel the reservation themselves."
+      },
+      {
+        "id": "hotel.6.1",
+        "expected": "SUPPORTED",
+        "baseline": "UNSUPPORTED",
+        "hybrid": "SUPPORTED",
+        "claim": "A rate that covers just the room does not come with breakfast."
+      },
+      {
+        "id": "hotel.7.3",
+        "expected": "CONTRADICTED",
+        "baseline": "NEEDS_REVIEW",
+        "hybrid": "CONTRADICTED",
+        "claim": "Pets may be left alone in the room."
+      },
+      {
+        "id": "hotel.8.3",
+        "expected": "CONTRADICTED",
+        "baseline": "NEEDS_REVIEW",
+        "hybrid": "CONTRADICTED",
+        "claim": "The property provides free courier delivery of lost items."
+      },
+      {
+        "id": "library.1.2",
+        "expected": "SUPPORTED",
+        "baseline": "UNSUPPORTED",
+        "hybrid": "SUPPORTED",
+        "claim": "A temporary visitor pass lets visitors read on site but not check out materials."
+      },
+      {
+        "id": "library.5.4",
+        "expected": "SUPPORTED",
+        "baseline": "NEEDS_REVIEW",
+        "hybrid": "SUPPORTED",
+        "claim": "The pickup period for an interlibrary loan appears in its own collection notification."
+      },
+      {
+        "id": "library.6.1",
+        "expected": "SUPPORTED",
+        "baseline": "NEEDS_REVIEW",
+        "hybrid": "SUPPORTED",
+        "claim": "The sourcing library determines whether borrowed material must remain inside a branch."
+      },
+      {
+        "id": "library.6.3",
+        "expected": "SUPPORTED",
+        "baseline": "NEEDS_REVIEW",
+        "hybrid": "SUPPORTED",
+        "claim": "A member has to accept an outside institution's handling fee before the request is ordered."
+      },
+      {
+        "id": "library.7.1",
+        "expected": "SUPPORTED",
+        "baseline": "NEEDS_REVIEW",
+        "hybrid": "SUPPORTED",
+        "claim": "Overdue ordinary books do not accumulate a daily fine."
+      },
+      {
+        "id": "rental.3.1",
+        "expected": "SUPPORTED",
+        "baseline": "UNSUPPORTED",
+        "hybrid": "SUPPORTED",
+        "claim": "You can switch collection locations before paying, provided the other branch has the equipment."
+      },
+      {
+        "id": "rental.4.3",
+        "expected": "CONTRADICTED",
+        "baseline": "NEEDS_REVIEW",
+        "hybrid": "CONTRADICTED",
+        "claim": "The security deposit is applied toward the rental fee."
+      },
+      {
+        "id": "rental.6.1",
+        "expected": "SUPPORTED",
+        "baseline": "NEEDS_REVIEW",
+        "hybrid": "SUPPORTED",
+        "claim": "Ordinary deterioration caused by appropriate use is free of charge."
+      }
+    ],
+    "regressed": [],
+    "new_false_support": [],
+    "new_false_contradictions": []
+  },
+  "gates": {
+    "exact_improvement_at_least_10pp": true,
+    "at_least_8_more_supported": true,
+    "no_baseline_correct_regressions": true,
+    "no_new_false_support": true,
+    "no_new_false_contradictions": true
+  },
+  "suite_seconds": {
+    "development": 4.900429950000216,
+    "validation": 7.906435717000022,
+    "final": 7.57344661299976
+  }
+}

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "library.1",
+    "question": "Who can get a borrowing card?",
+    "answer": "Residents can obtain a standard library card at no charge by presenting identification and current proof of address. A temporary visitor pass lets visitors read on site but not check out materials. All non-resident adults get a borrowing card free of charge. A library card includes a free subscription to every national newspaper.",
+    "gold": [
+      {
+        "id": "library.1.1",
+        "claim": "Residents can obtain a standard library card at no charge by presenting identification and current proof of address.",
+        "expected": "SUPPORTED",
+        "category": "literal",
+        "rationale": "1: exact."
+      },
+      {
+        "id": "library.1.2",
+        "claim": "A temporary visitor pass lets visitors read on site but not check out materials.",
+        "expected": "SUPPORTED",
+        "category": "paraphrase",
+        "rationale": "1: reading area only, no borrowing."
+      },
+      {
+        "id": "library.1.3",
+        "claim": "All non-resident adults get a borrowing card free of charge.",
+        "expected": "CONTRADICTED",
+        "category": "number",
+        "rationale": "1: yearly ₹600."
+      },
+      {
+        "id": "library.1.4",
+        "claim": "A library card includes a free subscription to every national newspaper.",
+        "expected": "UNSUPPORTED",
+        "category": "invented",
+        "rationale": "No subscription specified."
+      }
+    ]
+  },
+  {
+    "id": "library.2",
+    "question": "Can my friend pick up my items?",
+    "answer": "Members can appoint someone else to collect their holds if the person presents the card and corresponding authorization. Staff may give an authorized collector the member's entire borrowing history. A designated collector must show the member's library card. Friend referrals earn ₹100 in printing credit.",
+    "gold": [
+      {
+        "id": "library.2.1",
+        "claim": "Members can appoint someone else to collect their holds if the person presents the card and corresponding authorization.",
+        "expected": "SUPPORTED",
+        "category": "paraphrase",
+        "rationale": "1: designated collector, card and authorization."
+      },
+      {
+        "id": "library.2.2",
+        "claim": "Staff may give an authorized collector the member's entire borrowing history.",
+        "expected": "CONTRADICTED",
+        "category": "role",
+        "rationale": "1: staff cannot disclose history to collector."
+      },
+      {
+        "id": "library.2.3",
+        "claim": "A designated collector must show the member's library card.",
+        "expected": "SUPPORTED",
+        "category": "literal_variation",
+        "rationale": "1: card necessary (not sufficient, no exclusive claim)."
+      },
+      {
+        "id": "library.2.4",
+        "claim": "Friend referrals earn ₹100 in printing credit.",
+        "expected": "UNSUPPORTED",
+        "category": "invented",
+        "rationale": "No referral credit."
+      }
+    ]
+  },
+  {
+    "id": "library.3",
+    "question": "What can I borrow?",
+    "answer": "Standard members may have at most 20 ordinary books on loan at any given time. DVDs have a separate limit of four per account. An ordinary book has a three-week loan period. Visitors may borrow newspapers to read at home.",
+    "gold": [
+      {
+        "id": "library.3.1",
+        "claim": "Standard members may have at most 20 ordinary books on loan at any given time.",
+        "expected": "CONTRADICTED",
+        "category": "number",
+        "rationale": "2: 12."
+      },
+      {
+        "id": "library.3.2",
+        "claim": "DVDs have a separate limit of four per account.",
+        "expected": "SUPPORTED",
+        "category": "literal",
+        "rationale": "2: exact."
+      },
+      {
+        "id": "library.3.3",
+        "claim": "An ordinary book has a three-week loan period.",
+        "expected": "SUPPORTED",
+        "category": "paraphrase",
+        "rationale": "2: 21 calendar days."
+      },
+      {
+        "id": "library.3.4",
+        "claim": "Visitors may borrow newspapers to read at home.",
+        "expected": "CONTRADICTED",
+        "category": "negation",
+        "rationale": "2: use inside branch only."
+      }
+    ]
+  },
+  {
+    "id": "library.4",
+    "question": "Can I renew books and discs?",
+    "answer": "Provided nobody else has reserved it, you can extend a regular book loan on two occasions. A book can be renewed twice regardless of other reservations. The renewed due date is calculated from the renewal date rather than the original deadline. DVDs can be renewed.",
+    "gold": [
+      {
+        "id": "library.4.1",
+        "claim": "Provided nobody else has reserved it, you can extend a regular book loan on two occasions.",
+        "expected": "SUPPORTED",
+        "category": "paraphrase",
+        "rationale": "2: twice when no hold."
+      },
+      {
+        "id": "library.4.2",
+        "claim": "A book can be renewed twice regardless of other reservations.",
+        "expected": "CONTRADICTED",
+        "category": "scope",
+        "rationale": "2: explicitly no other reservation."
+      },
+      {
+        "id": "library.4.3",
+        "claim": "The renewed due date is calculated from the renewal date rather than the original deadline.",
+        "expected": "SUPPORTED",
+        "category": "paraphrase",
+        "rationale": "2: 21 days from renewal date."
+      },
+      {
+        "id": "library.4.4",
+        "claim": "DVDs can be renewed.",
+        "expected": "CONTRADICTED",
+        "category": "negation",
+        "rationale": "2: cannot."
+      }
+    ]
+  },
+  {
+    "id": "library.5",
+    "question": "How long are holds kept?",
+    "answer": "A reserved ordinary item is held for five calendar days after notification. A reserved item is held for five calendar days after notification. Ordinary holds expire automatically if they are not collected on time, and the library charges a fee when they expire. The pickup period for an interlibrary loan appears in its own collection notification.",
+    "gold": [
+      {
+        "id": "library.5.1",
+        "claim": "A reserved ordinary item is held for five calendar days after notification.",
+        "expected": "SUPPORTED",
+        "category": "literal",
+        "rationale": "3: restriction already present in sentence."
+      },
+      {
+        "id": "library.5.2",
+        "claim": "A reserved item is held for five calendar days after notification.",
+        "expected": "UNSUPPORTED",
+        "category": "scope",
+        "rationale": "3: ordinary only, not ILL."
+      },
+      {
+        "id": "library.5.3",
+        "claim": "Ordinary holds expire automatically if they are not collected on time, and the library charges a fee when they expire.",
+        "expected": "MIXED",
+        "category": "compound",
+        "rationale": "3: expiry true; fee explicitly absent."
+      },
+      {
+        "id": "library.5.4",
+        "claim": "The pickup period for an interlibrary loan appears in its own collection notification.",
+        "expected": "SUPPORTED",
+        "category": "paraphrase",
+        "rationale": "3: individual notifications."
+      }
+    ]
+  },
+  {
+    "id": "library.6",
+    "question": "How do interlibrary loans work?",
+    "answer": "The sourcing library determines whether borrowed material must remain inside a branch. Juniper sets the interlibrary due date and renewability of every item. A member has to accept an outside institution's handling fee before the request is ordered. The library guarantees that requested material will arrive.",
+    "gold": [
+      {
+        "id": "library.6.1",
+        "claim": "The sourcing library determines whether borrowed material must remain inside a branch.",
+        "expected": "SUPPORTED",
+        "category": "paraphrase",
+        "rationale": "4: supplying institution decides use restrictions."
+      },
+      {
+        "id": "library.6.2",
+        "claim": "Juniper sets the interlibrary due date and renewability of every item.",
+        "expected": "CONTRADICTED",
+        "category": "role",
+        "rationale": "4: supplying institution decides."
+      },
+      {
+        "id": "library.6.3",
+        "claim": "A member has to accept an outside institution's handling fee before the request is ordered.",
+        "expected": "SUPPORTED",
+        "category": "paraphrase",
+        "rationale": "4: acceptance before ordering."
+      },
+      {
+        "id": "library.6.4",
+        "claim": "The library guarantees that requested material will arrive.",
+        "expected": "CONTRADICTED",
+        "category": "modality",
+        "rationale": "4: not guaranteed."
+      }
+    ]
+  },
+  {
+    "id": "library.7",
+    "question": "What are overdue charges?",
+    "answer": "Overdue ordinary books do not accumulate a daily fine. DVDs carry an overdue charge of ₹30 per calendar day, limited to ₹200 per DVD. The total overdue charge cannot exceed two hundred rupees for any one DVD. Returning a late ordinary book restores borrowing once the rest of the account is in good standing.",
+    "gold": [
+      {
+        "id": "library.7.1",
+        "claim": "Overdue ordinary books do not accumulate a daily fine.",
+        "expected": "SUPPORTED",
+        "category": "paraphrase",
+        "rationale": "5: no daily fines."
+      },
+      {
+        "id": "library.7.2",
+        "claim": "DVDs carry an overdue charge of ₹30 per calendar day, limited to ₹200 per DVD.",
+        "expected": "CONTRADICTED",
+        "category": "number",
+        "rationale": "5: ₹20 per calendar day."
+      },
+      {
+        "id": "library.7.3",
+        "claim": "The total overdue charge cannot exceed two hundred rupees for any one DVD.",
+        "expected": "SUPPORTED",
+        "category": "paraphrase",
+        "rationale": "5: overdue charge limited to ₹200 per DVD."
+      },
+      {
+        "id": "library.7.4",
+        "claim": "Returning a late ordinary book restores borrowing once the rest of the account is in good standing.",
+        "expected": "SUPPORTED",
+        "category": "paraphrase",
+        "rationale": "5: return reinstates subject to good standing."
+      }
+    ]
+  },
+  {
+    "id": "library.8",
+    "question": "What if I lose my card or need a computer?",
+    "answer": "A replacement card costs ₹50. Staff will ask for your online banking PIN during a library account reset. Staff can give a computer user extra time if nobody is waiting. Library computers include free online certification exams.",
+    "gold": [
+      {
+        "id": "library.8.1",
+        "claim": "A replacement card costs ₹50.",
+        "expected": "SUPPORTED",
+        "category": "literal",
+        "rationale": "7: exact."
+      },
+      {
+        "id": "library.8.2",
+        "claim": "Staff will ask for your online banking PIN during a library account reset.",
+        "expected": "CONTRADICTED",
+        "category": "negation",
+        "rationale": "7: never request online banking PIN."
+      },
+      {
+        "id": "library.8.3",
+        "claim": "Staff can give a computer user extra time if nobody is waiting.",
+        "expected": "SUPPORTED",
+        "category": "paraphrase",
+        "rationale": "6: extension when no wait."
+      },
+      {
+        "id": "library.8.4",
+        "claim": "Library computers include free online certification exams.",
+        "expected": "UNSUPPORTED",
+        "category": "invented",
+        "rationale": "No certification benefit."
+      }
+    ]
+  }
+]

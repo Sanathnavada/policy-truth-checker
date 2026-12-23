@@ -1,0 +1,10 @@
+{
+  "billing/cases.json": "df8d186edb7f74523ecbe1852b746716d292e7992f3feabdf5b330071bf4b8cf",
+  "billing/policy.md": "52853b5435baf4a347df094fc3cfa8955b98992ed56b827b85a2df43612f5649",
+  "hotel/cases.json": "75c3f8a671b3424a9d5d427cb005493af38da18702da8b411e9b01943802af6d",
+  "hotel/policy.md": "c204e2fc93095c093493542c09a82fb06212d424aabc1c2255c576786d36d5b1",
+  "library/cases.json": "7270a487c410b5a847bb21451bcced27accead623e1a5b98a367ad315267679b",
+  "library/policy.md": "b82ee93b1afee73837584c16b2389082596de4a1ed1b4d977cd174a5e8d7ef07",
+  "rental/cases.json": "6193fc2cde86b33aa81c641d745828853db133b341b083d2d1bf00a54af3c63f",
+  "rental/policy.md": "7a4677edf17d4ae8d36663fa65e4919c7e69f39a6ab0ff9d76f2e526a39bcabc"
+}

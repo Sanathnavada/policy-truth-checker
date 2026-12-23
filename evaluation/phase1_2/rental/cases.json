@@ -1,0 +1,282 @@
+[
+  {
+    "id": "rental.1",
+    "question": "How do I reserve a kit?",
+    "answer": "You must be an adult of at least eighteen and show government-issued photographic ID when you collect the kit. The booking is secured once you receive a price estimate. The rental period starts at the scheduled collection time, even if a renter arrives late. The rental comes with a professional operator at no additional cost.",
+    "gold": [
+      {
+        "id": "rental.1.1",
+        "claim": "You must be an adult of at least eighteen and show government-issued photographic ID when you collect the kit.",
+        "expected": "SUPPORTED",
+        "category": "paraphrase",
+        "rationale": "1: age and ID."
+      },
+      {
+        "id": "rental.1.2",
+        "claim": "The booking is secured once you receive a price estimate.",
+        "expected": "CONTRADICTED",
+        "category": "negation",
+        "rationale": "1: estimate does not reserve stock; payment confirms."
+      },
+      {
+        "id": "rental.1.3",
+        "claim": "The rental period starts at the scheduled collection time, even if a renter arrives late.",
+        "expected": "SUPPORTED",
+        "category": "literal",
+        "rationale": "1: exact."
+      },
+      {
+        "id": "rental.1.4",
+        "claim": "The rental comes with a professional operator at no additional cost.",
+        "expected": "UNSUPPORTED",
+        "category": "invented",
+        "rationale": "No operator provided."
+      }
+    ]
+  },
+  {
+    "id": "rental.2",
+    "question": "Can my friend collect or operate it?",
+    "answer": "An additional authorized operator may be named in the rental contract before the equipment is handed over. An individual not listed on the agreement may operate hired motorized equipment. Customers receiving delivery must arrange for an authorized recipient to be present. FieldKit will leave a missed delivery outside your building.",
+    "gold": [
+      {
+        "id": "rental.2.1",
+        "claim": "An additional authorized operator may be named in the rental contract before the equipment is handed over.",
+        "expected": "SUPPORTED",
+        "category": "paraphrase",
+        "rationale": "1: add second operator before handover."
+      },
+      {
+        "id": "rental.2.2",
+        "claim": "An individual not listed on the agreement may operate hired motorized equipment.",
+        "expected": "CONTRADICTED",
+        "category": "scope",
+        "rationale": "1: only recorded people."
+      },
+      {
+        "id": "rental.2.3",
+        "claim": "Customers receiving delivery must arrange for an authorized recipient to be present.",
+        "expected": "SUPPORTED",
+        "category": "paraphrase",
+        "rationale": "2: authorized recipient at delivery address."
+      },
+      {
+        "id": "rental.2.4",
+        "claim": "FieldKit will leave a missed delivery outside your building.",
+        "expected": "CONTRADICTED",
+        "category": "negation",
+        "rationale": "2: never unattended."
+      }
+    ]
+  },
+  {
+    "id": "rental.3",
+    "question": "Can I change branches?",
+    "answer": "You can switch collection locations before paying, provided the other branch has the equipment. Equipment can be returned to any branch without written permission. The renter and staff member sign the checklist. FieldKit automatically gives you a loyalty credit for collecting from a different branch.",
+    "gold": [
+      {
+        "id": "rental.3.1",
+        "claim": "You can switch collection locations before paying, provided the other branch has the equipment.",
+        "expected": "SUPPORTED",
+        "category": "paraphrase",
+        "rationale": "2: branch change before payment subject to stock."
+      },
+      {
+        "id": "rental.3.2",
+        "claim": "Equipment can be returned to any branch without written permission.",
+        "expected": "CONTRADICTED",
+        "category": "scope",
+        "rationale": "2: named branch unless approved."
+      },
+      {
+        "id": "rental.3.3",
+        "claim": "The renter and staff member sign the checklist.",
+        "expected": "SUPPORTED",
+        "category": "literal",
+        "rationale": "2: exact."
+      },
+      {
+        "id": "rental.3.4",
+        "claim": "FieldKit automatically gives you a loyalty credit for collecting from a different branch.",
+        "expected": "UNSUPPORTED",
+        "category": "invented",
+        "rationale": "No transfer loyalty credit."
+      }
+    ]
+  },
+  {
+    "id": "rental.4",
+    "question": "How much is the deposit?",
+    "answer": "For a standard camera kit the refundable security deposit is ₹8,000. A professional lighting kit requires a refundable deposit of INR 8000. The security deposit is applied toward the rental fee. The camera kit includes a preloaded memory card containing photography tutorials.",
+    "gold": [
+      {
+        "id": "rental.4.1",
+        "claim": "For a standard camera kit the refundable security deposit is ₹8,000.",
+        "expected": "CONTRADICTED",
+        "category": "number",
+        "rationale": "3: standard ₹5,000; professional lighting ₹8,000 distractor."
+      },
+      {
+        "id": "rental.4.2",
+        "claim": "A professional lighting kit requires a refundable deposit of INR 8000.",
+        "expected": "SUPPORTED",
+        "category": "number_normalization",
+        "rationale": "3: ₹8,000."
+      },
+      {
+        "id": "rental.4.3",
+        "claim": "The security deposit is applied toward the rental fee.",
+        "expected": "CONTRADICTED",
+        "category": "negation",
+        "rationale": "3: deposit not payment toward fee."
+      },
+      {
+        "id": "rental.4.4",
+        "claim": "The camera kit includes a preloaded memory card containing photography tutorials.",
+        "expected": "UNSUPPORTED",
+        "category": "invented",
+        "rationale": "No tutorials."
+      }
+    ]
+  },
+  {
+    "id": "rental.5",
+    "question": "Can I keep the kit for longer?",
+    "answer": "To extend the hire, the branch must confirm availability and receive the extra payment before the extension is valid. Sending an extension request automatically postpones the return deadline. Early returns are refunded for the unused rental days. Unapproved late returns incur the normal daily rental rate for each started day beyond the due date.",
+    "gold": [
+      {
+        "id": "rental.5.1",
+        "claim": "To extend the hire, the branch must confirm availability and receive the extra payment before the extension is valid.",
+        "expected": "SUPPORTED",
+        "category": "paraphrase",
+        "rationale": "4: extension validity requirements."
+      },
+      {
+        "id": "rental.5.2",
+        "claim": "Sending an extension request automatically postpones the return deadline.",
+        "expected": "CONTRADICTED",
+        "category": "negation",
+        "rationale": "4: request alone not sufficient."
+      },
+      {
+        "id": "rental.5.3",
+        "claim": "Early returns are refunded for the unused rental days.",
+        "expected": "CONTRADICTED",
+        "category": "negation",
+        "rationale": "4: no early return refund."
+      },
+      {
+        "id": "rental.5.4",
+        "claim": "Unapproved late returns incur the normal daily rental rate for each started day beyond the due date.",
+        "expected": "SUPPORTED",
+        "category": "literal",
+        "rationale": "4: exact."
+      }
+    ]
+  },
+  {
+    "id": "rental.6",
+    "question": "What if there is damage?",
+    "answer": "Ordinary deterioration caused by appropriate use is free of charge. The security deposit is the maximum amount a renter can owe for damage. Renters with accidental-damage protection must pay ₹1,500 per qualifying incident as a deductible. Accidental-damage protection covers theft of equipment left unattended.",
+    "gold": [
+      {
+        "id": "rental.6.1",
+        "claim": "Ordinary deterioration caused by appropriate use is free of charge.",
+        "expected": "SUPPORTED",
+        "category": "paraphrase",
+        "rationale": "5: normal wear proper use not charged."
+      },
+      {
+        "id": "rental.6.2",
+        "claim": "The security deposit is the maximum amount a renter can owe for damage.",
+        "expected": "CONTRADICTED",
+        "category": "negation",
+        "rationale": "5: deposit does not cap liability."
+      },
+      {
+        "id": "rental.6.3",
+        "claim": "Renters with accidental-damage protection must pay ₹1,500 per qualifying incident as a deductible.",
+        "expected": "SUPPORTED",
+        "category": "paraphrase",
+        "rationale": "5: deductible."
+      },
+      {
+        "id": "rental.6.4",
+        "claim": "Accidental-damage protection covers theft of equipment left unattended.",
+        "expected": "CONTRADICTED",
+        "category": "scope",
+        "rationale": "5: theft and unattended loss excluded."
+      }
+    ]
+  },
+  {
+    "id": "rental.7",
+    "question": "What if I decide to cancel?",
+    "answer": "A confirmed reservation canceled more than two days before pickup gets the rental fee back. Cancellation 48 hours or less before collection incurs a charge of 50 percent of the rental fee. A no-show forfeits the rental fee, and the branch also keeps the security deposit when the kit was never handed over. Cancellation includes a voucher worth ₹100 for a future booking.",
+    "gold": [
+      {
+        "id": "rental.7.1",
+        "claim": "A confirmed reservation canceled more than two days before pickup gets the rental fee back.",
+        "expected": "SUPPORTED",
+        "category": "paraphrase",
+        "rationale": "6: more than 48 hours."
+      },
+      {
+        "id": "rental.7.2",
+        "claim": "Cancellation 48 hours or less before collection incurs a charge of 50 percent of the rental fee.",
+        "expected": "CONTRADICTED",
+        "category": "number",
+        "rationale": "6: 25 percent."
+      },
+      {
+        "id": "rental.7.3",
+        "claim": "A no-show forfeits the rental fee, and the branch also keeps the security deposit when the kit was never handed over.",
+        "expected": "MIXED",
+        "category": "compound",
+        "rationale": "6: first supported; never handed-over deposit refunded."
+      },
+      {
+        "id": "rental.7.4",
+        "claim": "Cancellation includes a voucher worth ₹100 for a future booking.",
+        "expected": "UNSUPPORTED",
+        "category": "invented",
+        "rationale": "No voucher."
+      }
+    ]
+  },
+  {
+    "id": "rental.8",
+    "question": "The equipment is defective. What can you do?",
+    "answer": "Contact the branch before trying to fix equipment with a pre-existing malfunction. When a pre-existing defect prevents use and no equivalent replacement is available, the unused rental period is refunded. FieldKit reimburses lost earnings arising from an equipment malfunction. Customers receive free lessons from a camera technician while a defect is being investigated.",
+    "gold": [
+      {
+        "id": "rental.8.1",
+        "claim": "Contact the branch before trying to fix equipment with a pre-existing malfunction.",
+        "expected": "SUPPORTED",
+        "category": "paraphrase",
+        "rationale": "6: contact before repair."
+      },
+      {
+        "id": "rental.8.2",
+        "claim": "When a pre-existing defect prevents use and no equivalent replacement is available, the unused rental period is refunded.",
+        "expected": "SUPPORTED",
+        "category": "multi_sentence",
+        "rationale": "6: replacement or refund unused period."
+      },
+      {
+        "id": "rental.8.3",
+        "claim": "FieldKit reimburses lost earnings arising from an equipment malfunction.",
+        "expected": "CONTRADICTED",
+        "category": "negation",
+        "rationale": "6: no lost income."
+      },
+      {
+        "id": "rental.8.4",
+        "claim": "Customers receive free lessons from a camera technician while a defect is being investigated.",
+        "expected": "UNSUPPORTED",
+        "category": "invented",
+        "rationale": "No lessons."
+      }
+    ]
+  }
+]

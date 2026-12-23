@@ -1,0 +1,282 @@
+[
+  {
+    "id": "billing.1",
+    "question": "Who can manage billing?",
+    "answer": "Payment details can be changed by the workspace's billing owner alone. A workspace administrator may cancel the subscription without being the billing owner. Ownership can be passed to a currently active administrator once their email address is confirmed. All new owners automatically gain access to the former owner's private files.",
+    "gold": [
+      {
+        "id": "billing.1.1",
+        "claim": "Payment details can be changed by the workspace's billing owner alone.",
+        "expected": "SUPPORTED",
+        "category": "paraphrase",
+        "rationale": "1: only billing owner can change payment method."
+      },
+      {
+        "id": "billing.1.2",
+        "claim": "A workspace administrator may cancel the subscription without being the billing owner.",
+        "expected": "CONTRADICTED",
+        "category": "role",
+        "rationale": "1: only billing owner may cancel."
+      },
+      {
+        "id": "billing.1.3",
+        "claim": "Ownership can be passed to a currently active administrator once their email address is confirmed.",
+        "expected": "SUPPORTED",
+        "category": "paraphrase",
+        "rationale": "1: transfer conditions."
+      },
+      {
+        "id": "billing.1.4",
+        "claim": "All new owners automatically gain access to the former owner's private files.",
+        "expected": "CONTRADICTED",
+        "category": "scope",
+        "rationale": "1: transfer does not grant access to private documents."
+      }
+    ]
+  },
+  {
+    "id": "billing.2",
+    "question": "Do guests affect my bill?",
+    "answer": "Guests with read-only access do not consume paid seats. Rivermark starts billing for an invited account only after the invitation is accepted. The Starter plan supports up to ten named members. Your subscription includes complimentary tax preparation.",
+    "gold": [
+      {
+        "id": "billing.2.1",
+        "claim": "Guests with read-only access do not consume paid seats.",
+        "expected": "SUPPORTED",
+        "category": "literal",
+        "rationale": "1: exact statement."
+      },
+      {
+        "id": "billing.2.2",
+        "claim": "Rivermark starts billing for an invited account only after the invitation is accepted.",
+        "expected": "SUPPORTED",
+        "category": "paraphrase",
+        "rationale": "1: acceptance condition."
+      },
+      {
+        "id": "billing.2.3",
+        "claim": "The Starter plan supports up to ten named members.",
+        "expected": "CONTRADICTED",
+        "category": "number",
+        "rationale": "1: five."
+      },
+      {
+        "id": "billing.2.4",
+        "claim": "Your subscription includes complimentary tax preparation.",
+        "expected": "UNSUPPORTED",
+        "category": "invented",
+        "rationale": "No mention of tax preparation."
+      }
+    ]
+  },
+  {
+    "id": "billing.3",
+    "question": "What happens when my trial ends?",
+    "answer": "A payment card is unnecessary for activating a new workspace's two-week Team trial. Trial customers who have not supplied payment information will be billed automatically. A trial workspace with no payment method always moves to Starter. Even while edits are suspended after the trial, existing files can still be read.",
+    "gold": [
+      {
+        "id": "billing.3.1",
+        "claim": "A payment card is unnecessary for activating a new workspace's two-week Team trial.",
+        "expected": "SUPPORTED",
+        "category": "paraphrase",
+        "rationale": "2: 14-day trial without payment method."
+      },
+      {
+        "id": "billing.3.2",
+        "claim": "Trial customers who have not supplied payment information will be billed automatically.",
+        "expected": "CONTRADICTED",
+        "category": "negation",
+        "rationale": "2: no automatic charge."
+      },
+      {
+        "id": "billing.3.3",
+        "claim": "A trial workspace with no payment method always moves to Starter.",
+        "expected": "UNSUPPORTED",
+        "category": "scope",
+        "rationale": "2: only if member limit met."
+      },
+      {
+        "id": "billing.3.4",
+        "claim": "Even while edits are suspended after the trial, existing files can still be read.",
+        "expected": "SUPPORTED",
+        "category": "paraphrase",
+        "rationale": "2: readability during editing pause."
+      }
+    ]
+  },
+  {
+    "id": "billing.4",
+    "question": "How do plan changes work?",
+    "answer": "Increasing the number of seats changes your current invoice in proportion to the remaining period. Seat reductions lower the amount billed at the next renewal. An upgrade becomes active at once, and a downgrade takes effect immediately too. The service charges ₹500 for changing plans.",
+    "gold": [
+      {
+        "id": "billing.4.1",
+        "claim": "Increasing the number of seats changes your current invoice in proportion to the remaining period.",
+        "expected": "SUPPORTED",
+        "category": "paraphrase",
+        "rationale": "2: prorated increase."
+      },
+      {
+        "id": "billing.4.2",
+        "claim": "Seat reductions lower the amount billed at the next renewal.",
+        "expected": "SUPPORTED",
+        "category": "paraphrase",
+        "rationale": "2: seat removals at next renewal."
+      },
+      {
+        "id": "billing.4.3",
+        "claim": "An upgrade becomes active at once, and a downgrade takes effect immediately too.",
+        "expected": "MIXED",
+        "category": "compound",
+        "rationale": "2: upgrade immediate, downgrade next renewal."
+      },
+      {
+        "id": "billing.4.4",
+        "claim": "The service charges ₹500 for changing plans.",
+        "expected": "UNSUPPORTED",
+        "category": "invented",
+        "rationale": "No plan-change fee specified."
+      }
+    ]
+  },
+  {
+    "id": "billing.5",
+    "question": "What if my payment fails?",
+    "answer": "If a renewal payment fails, editing remains available for 14 calendar days while the billing system retries. Once the failed-payment grace period is over, you can read documents but no longer edit them. The billing owner can replace an expired card on their own. A tax invoice can be reissued to a different legal entity after payment.",
+    "gold": [
+      {
+        "id": "billing.5.1",
+        "claim": "If a renewal payment fails, editing remains available for 14 calendar days while the billing system retries.",
+        "expected": "CONTRADICTED",
+        "category": "number",
+        "rationale": "3: 7 calendar days."
+      },
+      {
+        "id": "billing.5.2",
+        "claim": "Once the failed-payment grace period is over, you can read documents but no longer edit them.",
+        "expected": "SUPPORTED",
+        "category": "paraphrase",
+        "rationale": "3: workspace becomes read-only."
+      },
+      {
+        "id": "billing.5.3",
+        "claim": "The billing owner can replace an expired card on their own.",
+        "expected": "SUPPORTED",
+        "category": "paraphrase",
+        "rationale": "3: update without contacting support."
+      },
+      {
+        "id": "billing.5.4",
+        "claim": "A tax invoice can be reissued to a different legal entity after payment.",
+        "expected": "CONTRADICTED",
+        "category": "negation",
+        "rationale": "3: cannot be reissued."
+      }
+    ]
+  },
+  {
+    "id": "billing.6",
+    "question": "Can I get my money back?",
+    "answer": "The billing owner may request a full refund within 15 calendar days of the initial charge. For a newly purchased annual subscription bought directly, the owner has fifteen calendar days from the first payment to ask for a full refund. Monthly subscription fees are refundable after the invoice has been paid. A confirmed duplicate charge is eligible for a free three-month extension.",
+    "gold": [
+      {
+        "id": "billing.6.1",
+        "claim": "The billing owner may request a full refund within 15 calendar days of the initial charge.",
+        "expected": "UNSUPPORTED",
+        "category": "scope",
+        "rationale": "4: previous restriction limits entitlement to new direct annual subscription; standalone answer omits it."
+      },
+      {
+        "id": "billing.6.2",
+        "claim": "For a newly purchased annual subscription bought directly, the owner has fifteen calendar days from the first payment to ask for a full refund.",
+        "expected": "SUPPORTED",
+        "category": "multi_sentence",
+        "rationale": "4: combines the adjacent eligibility scope and refund clause."
+      },
+      {
+        "id": "billing.6.3",
+        "claim": "Monthly subscription fees are refundable after the invoice has been paid.",
+        "expected": "CONTRADICTED",
+        "category": "negation",
+        "rationale": "4: non-refundable."
+      },
+      {
+        "id": "billing.6.4",
+        "claim": "A confirmed duplicate charge is eligible for a free three-month extension.",
+        "expected": "UNSUPPORTED",
+        "category": "invented",
+        "rationale": "4: investigation permitted, no extension."
+      }
+    ]
+  },
+  {
+    "id": "billing.7",
+    "question": "If I close my account, what happens to my files?",
+    "answer": "Administrators can download the shared workspace documents as a compressed archive. Administrators can export every user's private documents. The export link itself expires 48 hours after issuance. The final export contains all billing records.",
+    "gold": [
+      {
+        "id": "billing.7.1",
+        "claim": "Administrators can download the shared workspace documents as a compressed archive.",
+        "expected": "SUPPORTED",
+        "category": "paraphrase",
+        "rationale": "5: ZIP export by admin."
+      },
+      {
+        "id": "billing.7.2",
+        "claim": "Administrators can export every user's private documents.",
+        "expected": "CONTRADICTED",
+        "category": "role",
+        "rationale": "5: private docs by individual owners only."
+      },
+      {
+        "id": "billing.7.3",
+        "claim": "The export link itself expires 48 hours after issuance.",
+        "expected": "SUPPORTED",
+        "category": "literal",
+        "rationale": "5: exact sentence."
+      },
+      {
+        "id": "billing.7.4",
+        "claim": "The final export contains all billing records.",
+        "expected": "CONTRADICTED",
+        "category": "negation",
+        "rationale": "5: billing records excluded."
+      }
+    ]
+  },
+  {
+    "id": "billing.8",
+    "question": "What support can I expect?",
+    "answer": "The two-hour critical-outage acknowledgment target is not a promise to fix the outage in two hours. Support will resolve every critical outage within two hours. Team subscribers can also email the support team. Starter users get free home installation of network equipment.",
+    "gold": [
+      {
+        "id": "billing.8.1",
+        "claim": "The two-hour critical-outage acknowledgment target is not a promise to fix the outage in two hours.",
+        "expected": "SUPPORTED",
+        "category": "paraphrase",
+        "rationale": "6: response target not resolution guarantee."
+      },
+      {
+        "id": "billing.8.2",
+        "claim": "Support will resolve every critical outage within two hours.",
+        "expected": "CONTRADICTED",
+        "category": "modality",
+        "rationale": "6: explicitly not guaranteed resolution."
+      },
+      {
+        "id": "billing.8.3",
+        "claim": "Team subscribers can also email the support team.",
+        "expected": "SUPPORTED",
+        "category": "literal",
+        "rationale": "6: exact sentence."
+      },
+      {
+        "id": "billing.8.4",
+        "claim": "Starter users get free home installation of network equipment.",
+        "expected": "UNSUPPORTED",
+        "category": "invented",
+        "rationale": "No such support benefit."
+      }
+    ]
+  }
+]
