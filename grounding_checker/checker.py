@@ -152,6 +152,8 @@ def check_answer(reference: str, answer: str, *, semantic: SemanticVerifier | No
         overall = "NEEDS_REVIEW"
     elif counts["SUPPORTED"] == len(results):
         overall = "SUPPORTED"
+    elif counts["CONTRADICTED"]:
+        overall = "CONTRADICTED"
     else:
         overall = "UNSUPPORTED"
     report = {"verdict": overall, "counts": dict(sorted(counts.items())),

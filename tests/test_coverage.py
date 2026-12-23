@@ -45,7 +45,7 @@ class CoverageTests(unittest.TestCase):
         # the original rules deliberately abstain on narrower bounds.
         wider = check_answer_with_coverage(REFERENCE,
             "Customers may request a return within 60 days of delivery.", [FACTS[0]])
-        self.assertEqual(wider["verdict"], "UNSUPPORTED")
+        self.assertEqual(wider["verdict"], "CONTRADICTED")
         self.assertEqual(wider["coverage"]["counts"], {"NEEDS_REVIEW": 1})
         conflicting = check_answer_with_coverage(REFERENCE, FACTS[0] + " " + wrong, [FACTS[0]])
         self.assertEqual(conflicting["coverage"]["counts"], {"NEEDS_REVIEW": 1})

@@ -114,7 +114,7 @@ def main() -> int:
                 print(json.dumps({"mode": "hybrid" if semantic else "deterministic", "cases": results},
                                  indent=2, ensure_ascii=False))
             else:
-                print("GROUNDED OR NOT | " + ("Semantic fallback" if semantic else "Rules only"))
+                print("GROUNDED OR NOT | " + ("Layer 1 + 2 (semantic)" if semantic else "Layer 1 (deterministic)"))
                 print("=" * 70)
                 for i, result in enumerate(results, 1):
                     report = result["report"]
@@ -127,7 +127,7 @@ def main() -> int:
                         summary += f"; {covered['counts'].get('COVERED', 0)}/{covered['policy_verified']} required facts covered"
                     print(f"{i}. {result['name']}\n   {verdict_label(report['verdict'])} | {summary}")
                     if "rules_only_verdict" in result:
-                        print(f"   Rules only: {result['rules_only_verdict']} -> Current: {report['verdict']}")
+                        print(f"   Layer 1: {result['rules_only_verdict']} -> Layer 1 + 2: {report['verdict']}")
                 print("\nCLAIM DETAILS")
                 for i, result in enumerate(results, 1):
                     print(f"\n{'=' * 70}\n{i}. {result['name']}\n{'=' * 70}")

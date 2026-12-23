@@ -90,5 +90,20 @@ class GroundingTests(unittest.TestCase):
         condition = "If the item is damaged, returns are free and customers may request a replacement."
         self.assertEqual(len(check_answer(reference, condition)["claims"]), 1)
 
+    def test_overall_verdict_reports_contradiction(self):
+        reference = (ROOT / "examples/support_policy.md").read_text(encoding="utf-8")
+        contradicted = "Customers may request a return within 60 days of delivery."
+        unsupported = "Every purchase includes a free annual cinema subscription."
+        supported = "Customers may request a return within 30 days of delivery."
+        cases = [
+            (contradicted, "CONTRADICTED"),
+            (contradicted + " " + unsupported, "CONTRADICTED"),
+            (unsupported, "UNSUPPORTED"),
+            (supported + " " + contradicted, "PARTIALLY_SUPPORTED"),
+        ]
+        for answer, overall in cases:
+            with self.subTest(answer=answer):
+                self.assertEqual(check_answer(reference, answer)["verdict"], overall)
+
 if __name__ == "__main__":
     unittest.main()

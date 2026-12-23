@@ -32,7 +32,7 @@
   {
     "name": "Contradicted — a changed deadline",
     "answer": "Customers may request a return within 60 days of delivery.",
-    "expected_overall": "UNSUPPORTED",
+    "expected_overall": "CONTRADICTED",
     "expected_claims": [
       "CONTRADICTED"
     ]
