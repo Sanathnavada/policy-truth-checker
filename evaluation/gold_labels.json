@@ -1,0 +1,317 @@
+[
+  {
+    "id": 1,
+    "category": "literal",
+    "expected": "SUPPORTED",
+    "claim": "Eligible full-time employees receive 18 working days of annual leave per calendar year.",
+    "rationale": "Direct policy sentence."
+  },
+  {
+    "id": 2,
+    "category": "literal",
+    "expected": "SUPPORTED",
+    "claim": "Annual leave is credited monthly at a rate of 1.5 days.",
+    "rationale": "Direct policy sentence."
+  },
+  {
+    "id": 3,
+    "category": "literal",
+    "expected": "SUPPORTED",
+    "claim": "Unused sick leave cannot be carried forward to the following year.",
+    "rationale": "Direct policy sentence."
+  },
+  {
+    "id": 4,
+    "category": "literal",
+    "expected": "SUPPORTED",
+    "claim": "Working from another country requires written approval from People Operations and the employee's manager before travel.",
+    "rationale": "Direct policy sentence."
+  },
+  {
+    "id": 5,
+    "category": "literal",
+    "expected": "SUPPORTED",
+    "claim": "Managers conduct a formal performance review twice per year.",
+    "rationale": "Direct policy sentence."
+  },
+  {
+    "id": 6,
+    "category": "literal",
+    "expected": "SUPPORTED",
+    "claim": "The company provides a laptop to employees whose roles require one.",
+    "rationale": "Direct policy sentence."
+  },
+  {
+    "id": 7,
+    "category": "literal",
+    "expected": "SUPPORTED",
+    "claim": "Claims must include an itemized receipt and be submitted within 60 days of purchase.",
+    "rationale": "Direct policy sentence."
+  },
+  {
+    "id": 8,
+    "category": "literal",
+    "expected": "SUPPORTED",
+    "claim": "Personal sightseeing and expenses for accompanying family members are not reimbursable.",
+    "rationale": "Direct policy sentence."
+  },
+  {
+    "id": 9,
+    "category": "paraphrase",
+    "expected": "SUPPORTED",
+    "claim": "Full-time staff get eighteen working days of annual leave each year.",
+    "rationale": "Paraphrase of the annual leave entitlement."
+  },
+  {
+    "id": 10,
+    "category": "paraphrase",
+    "expected": "SUPPORTED",
+    "claim": "A manager must approve business travel before an employee books it.",
+    "rationale": "Reworded approval rule."
+  },
+  {
+    "id": 11,
+    "category": "paraphrase",
+    "expected": "SUPPORTED",
+    "claim": "Sick leave cannot be rolled over into next year.",
+    "rationale": "Paraphrase of the sick leave carry-forward rule."
+  },
+  {
+    "id": 12,
+    "category": "paraphrase",
+    "expected": "SUPPORTED",
+    "claim": "A missing company laptop must be reported to IT within one day of discovery.",
+    "rationale": "A laptop is a company device; 24 hours is one day."
+  },
+  {
+    "id": 13,
+    "category": "paraphrase",
+    "expected": "SUPPORTED",
+    "claim": "Before buying home-office equipment under the allowance, employees need their manager's approval.",
+    "rationale": "Equivalent approval rule."
+  },
+  {
+    "id": 14,
+    "category": "paraphrase",
+    "expected": "SUPPORTED",
+    "claim": "People Operations and the employee's manager must both approve work from another country in writing before travel.",
+    "rationale": "Reordered but equivalent requirements."
+  },
+  {
+    "id": 15,
+    "category": "paraphrase",
+    "expected": "SUPPORTED",
+    "claim": "Remaining learning funds do not roll over to the following financial year.",
+    "rationale": "Equivalent non-carry-forward rule."
+  },
+  {
+    "id": 16,
+    "category": "paraphrase",
+    "expected": "SUPPORTED",
+    "claim": "The learning allowance covers approved training courses and certification examinations.",
+    "rationale": "Equivalent approved course and exam fees."
+  },
+  {
+    "id": 17,
+    "category": "wrong_number",
+    "expected": "CONTRADICTED",
+    "claim": "Eligible full-time employees receive 28 working days of annual leave per calendar year.",
+    "rationale": "Policy says 18 days."
+  },
+  {
+    "id": 18,
+    "category": "wrong_number",
+    "expected": "CONTRADICTED",
+    "claim": "Eligible full-time employees receive 18 working days of annual leave per month.",
+    "rationale": "The entitlement is per calendar year, not per month."
+  },
+  {
+    "id": 19,
+    "category": "wrong_number",
+    "expected": "CONTRADICTED",
+    "claim": "Unused sick leave can be carried forward to the following year.",
+    "rationale": "Policy explicitly says it cannot."
+  },
+  {
+    "id": 20,
+    "category": "wrong_number",
+    "expected": "CONTRADICTED",
+    "claim": "Employees must report a lost or stolen company device to IT within 72 hours of discovering the loss.",
+    "rationale": "Policy says within 24 hours."
+  },
+  {
+    "id": 21,
+    "category": "wrong_number",
+    "expected": "CONTRADICTED",
+    "claim": "Employees with an approved hybrid or remote arrangement may claim up to ₹24,000 for eligible home-office equipment once every 24 months.",
+    "rationale": "The actual cap is ₹12,000."
+  },
+  {
+    "id": 22,
+    "category": "wrong_number",
+    "expected": "CONTRADICTED",
+    "claim": "Claims must include an itemized receipt and be submitted within 90 days of purchase.",
+    "rationale": "Equipment claims are due within 60 days."
+  },
+  {
+    "id": 23,
+    "category": "wrong_number",
+    "expected": "CONTRADICTED",
+    "claim": "Managers conduct a formal performance review four times per year.",
+    "rationale": "The policy says twice yearly."
+  },
+  {
+    "id": 24,
+    "category": "wrong_number",
+    "expected": "CONTRADICTED",
+    "claim": "Employees may carry forward up to 10 unused annual leave days at year end.",
+    "rationale": "The policy sets a five-day maximum."
+  },
+  {
+    "id": 25,
+    "category": "negation",
+    "expected": "CONTRADICTED",
+    "claim": "Employees may share company passwords with colleagues.",
+    "rationale": "Policy explicitly prohibits sharing passwords with another person."
+  },
+  {
+    "id": 26,
+    "category": "negation",
+    "expected": "CONTRADICTED",
+    "claim": "Employees do not need manager approval before booking business travel.",
+    "rationale": "Policy requires manager approval before booking."
+  },
+  {
+    "id": 27,
+    "category": "negation",
+    "expected": "CONTRADICTED",
+    "claim": "Personal sightseeing is reimbursable on approved business trips.",
+    "rationale": "Policy explicitly excludes personal sightseeing."
+  },
+  {
+    "id": 28,
+    "category": "negation",
+    "expected": "CONTRADICTED",
+    "claim": "Unused learning allowance carries forward to the next financial year.",
+    "rationale": "Policy says it does not carry forward."
+  },
+  {
+    "id": 29,
+    "category": "missing_condition",
+    "expected": "UNSUPPORTED",
+    "claim": "All employees are entitled to work remotely three days every week.",
+    "rationale": "Only approved hybrid roles have the allowance; it is a maximum, not a guaranteed entitlement."
+  },
+  {
+    "id": 30,
+    "category": "missing_condition",
+    "expected": "UNSUPPORTED",
+    "claim": "Employees can work remotely up to three days per week.",
+    "rationale": "This sentence appears verbatim, but omits the previous sentence restricting it to approved hybrid roles. As a standalone claim it overgeneralizes."
+  },
+  {
+    "id": 31,
+    "category": "missing_condition",
+    "expected": "UNSUPPORTED",
+    "claim": "Every employee receives a company laptop.",
+    "rationale": "Only employees whose roles require a laptop are guaranteed one."
+  },
+  {
+    "id": 32,
+    "category": "missing_condition",
+    "expected": "UNSUPPORTED",
+    "claim": "The company reimburses all home-office purchases.",
+    "rationale": "Only eligible equipment is reimbursable with approval, receipts, caps and deadlines."
+  },
+  {
+    "id": 33,
+    "category": "missing_condition",
+    "expected": "UNSUPPORTED",
+    "claim": "Every employee receives ₹20,000 for learning each year.",
+    "rationale": "Eligibility, six months of service, approval and the up-to cap matter."
+  },
+  {
+    "id": 34,
+    "category": "unsupported",
+    "expected": "UNSUPPORTED",
+    "claim": "Employees receive a free annual cinema subscription.",
+    "rationale": "The policy does not mention cinema subscriptions."
+  },
+  {
+    "id": 35,
+    "category": "unsupported",
+    "expected": "UNSUPPORTED",
+    "claim": "The company provides complimentary international flight upgrades.",
+    "rationale": "No flight upgrade benefit is described."
+  },
+  {
+    "id": 36,
+    "category": "unsupported",
+    "expected": "UNSUPPORTED",
+    "claim": "Employees receive a free gym membership.",
+    "rationale": "No gym membership is specified."
+  },
+  {
+    "id": 37,
+    "category": "unsupported",
+    "expected": "UNSUPPORTED",
+    "claim": "The office serves complimentary sushi on Fridays.",
+    "rationale": "No meal benefit is specified."
+  },
+  {
+    "id": 38,
+    "category": "compound",
+    "expected": "MIXED",
+    "claim": "Employees receive 18 days of annual leave and 12 days of sick leave each year.",
+    "rationale": "Annual leave is 18 days, but sick leave is 8 days."
+  },
+  {
+    "id": 39,
+    "category": "compound",
+    "expected": "MIXED",
+    "claim": "Managers conduct a formal performance review twice per year and every employee receives an automatic promotion.",
+    "rationale": "The review frequency is supported; an automatic promotion is not mentioned."
+  },
+  {
+    "id": 40,
+    "category": "compound",
+    "expected": "MIXED",
+    "claim": "Employees may contact People Operations through people@northstarlabs.example for policy questions, and the office is open on Sundays.",
+    "rationale": "The People Operations contact is supported, but Sunday office hours are not mentioned."
+  },
+  {
+    "id": 41,
+    "category": "multi_sentence",
+    "expected": "SUPPORTED",
+    "claim": "Employees eligible for annual leave may carry forward five unused days, which expire after March 31 of the following year.",
+    "rationale": "Supported across consecutive annual-leave sentences."
+  },
+  {
+    "id": 42,
+    "category": "multi_sentence",
+    "expected": "SUPPORTED",
+    "claim": "Approved hybrid staff may claim up to ₹12,000 for a work monitor once every 24 months.",
+    "rationale": "Supported by combining eligibility, cap and eligible equipment."
+  },
+  {
+    "id": 43,
+    "category": "condition",
+    "expected": "CONTRADICTED",
+    "claim": "An employee may work from another country without obtaining any written approval.",
+    "rationale": "Written approval is required before travel."
+  },
+  {
+    "id": 44,
+    "category": "condition",
+    "expected": "CONTRADICTED",
+    "claim": "Employees must return their company equipment exactly 30 days after their final working day.",
+    "rationale": "The rule says by the final working day unless IT approves a different date."
+  },
+  {
+    "id": 45,
+    "category": "unsupported",
+    "expected": "UNSUPPORTED",
+    "claim": "Northstar Labs was founded in 1995 and has an office on Mars.",
+    "rationale": "Neither fact is in the document."
+  }
+]

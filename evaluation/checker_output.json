@@ -1,0 +1,320 @@
+{
+  "verdict": "NEEDS_REVIEW",
+  "claims": [
+    {
+      "claim": "Eligible full-time employees receive 18 working days of annual leave per calendar year.",
+      "verdict": "SUPPORTED",
+      "evidence": "Eligible full-time employees receive 18 working days of annual leave per calendar year.",
+      "section": "4. Annual leave",
+      "reason": "The claim matches a reference sentence after case, whitespace and ending punctuation normalization."
+    },
+    {
+      "claim": "Annual leave is credited monthly at a rate of 1.5 days.",
+      "verdict": "SUPPORTED",
+      "evidence": "Annual leave is credited monthly at a rate of 1.5 days.",
+      "section": "4. Annual leave",
+      "reason": "The claim matches a reference sentence after case, whitespace and ending punctuation normalization."
+    },
+    {
+      "claim": "Unused sick leave cannot be carried forward to the following year.",
+      "verdict": "SUPPORTED",
+      "evidence": "Unused sick leave cannot be carried forward to the following year.",
+      "section": "5. Sick leave and emergencies",
+      "reason": "The claim matches a reference sentence after case, whitespace and ending punctuation normalization."
+    },
+    {
+      "claim": "Working from another country requires written approval from People Operations and the employee's manager before travel.",
+      "verdict": "SUPPORTED",
+      "evidence": "Working from another country requires written approval from People Operations and the employee's manager before travel.",
+      "section": "3. Hybrid and remote work",
+      "reason": "The claim matches a reference sentence after case, whitespace and ending punctuation normalization."
+    },
+    {
+      "claim": "Managers conduct a formal performance review twice per year.",
+      "verdict": "SUPPORTED",
+      "evidence": "Managers conduct a formal performance review twice per year.",
+      "section": "11. Performance and conduct",
+      "reason": "The claim matches a reference sentence after case, whitespace and ending punctuation normalization."
+    },
+    {
+      "claim": "The company provides a laptop to employees whose roles require one.",
+      "verdict": "SUPPORTED",
+      "evidence": "The company provides a laptop to employees whose roles require one.",
+      "section": "7. Equipment and security",
+      "reason": "The claim matches a reference sentence after case, whitespace and ending punctuation normalization."
+    },
+    {
+      "claim": "Claims must include an itemized receipt and be submitted within 60 days of purchase.",
+      "verdict": "SUPPORTED",
+      "evidence": "Claims must include an itemized receipt and be submitted within 60 days of purchase.",
+      "section": "8. Home-office expenses",
+      "reason": "The claim matches a reference sentence after case, whitespace and ending punctuation normalization."
+    },
+    {
+      "claim": "Personal sightseeing and expenses for accompanying family members are not reimbursable.",
+      "verdict": "SUPPORTED",
+      "evidence": "Personal sightseeing and expenses for accompanying family members are not reimbursable.",
+      "section": "9. Business travel and expenses",
+      "reason": "The claim matches a reference sentence after case, whitespace and ending punctuation normalization."
+    },
+    {
+      "claim": "Full-time staff get eighteen working days of annual leave each year.",
+      "verdict": "NEEDS_REVIEW",
+      "evidence": "Eligible full-time employees receive 18 working days of annual leave per calendar year.",
+      "section": "4. Annual leave",
+      "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+    },
+    {
+      "claim": "A manager must approve business travel before an employee books it.",
+      "verdict": "NEEDS_REVIEW",
+      "evidence": "Employees must obtain manager approval before booking business travel.",
+      "section": "9. Business travel and expenses",
+      "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+    },
+    {
+      "claim": "Sick leave cannot be rolled over into next year.",
+      "verdict": "NEEDS_REVIEW",
+      "evidence": "Unused sick leave cannot be carried forward to the following year.",
+      "section": "5. Sick leave and emergencies",
+      "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+    },
+    {
+      "claim": "A missing company laptop must be reported to IT within one day of discovery.",
+      "verdict": "NEEDS_REVIEW",
+      "evidence": "The company provides a laptop to employees whose roles require one.",
+      "section": "7. Equipment and security",
+      "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+    },
+    {
+      "claim": "Before buying home-office equipment under the allowance, employees need their manager's approval.",
+      "verdict": "NEEDS_REVIEW",
+      "evidence": "An employee must obtain manager approval before purchasing an item under this allowance.",
+      "section": "8. Home-office expenses",
+      "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+    },
+    {
+      "claim": "People Operations and the employee's manager must both approve work from another country in writing before travel.",
+      "verdict": "NEEDS_REVIEW",
+      "evidence": "Working from another country requires written approval from People Operations and the employee's manager before travel.",
+      "section": "3. Hybrid and remote work",
+      "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+    },
+    {
+      "claim": "Remaining learning funds do not roll over to the following financial year.",
+      "verdict": "NEEDS_REVIEW",
+      "evidence": "Unused learning allowance does not carry forward to the next financial year.",
+      "section": "10. Learning and development",
+      "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+    },
+    {
+      "claim": "The learning allowance covers approved training courses and certification examinations.",
+      "verdict": "NEEDS_REVIEW",
+      "evidence": "The learning allowance covers approved course fees and certification exam fees.",
+      "section": "10. Learning and development",
+      "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+    },
+    {
+      "claim": "Eligible full-time employees receive 28 working days of annual leave per calendar year.",
+      "verdict": "NEEDS_REVIEW",
+      "evidence": "Eligible full-time employees receive 18 working days of annual leave per calendar year.",
+      "section": "4. Annual leave",
+      "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+    },
+    {
+      "claim": "Eligible full-time employees receive 18 working days of annual leave per month.",
+      "verdict": "NEEDS_REVIEW",
+      "evidence": "Eligible full-time employees receive 18 working days of annual leave per calendar year.",
+      "section": "4. Annual leave",
+      "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+    },
+    {
+      "claim": "Unused sick leave can be carried forward to the following year.",
+      "verdict": "NEEDS_REVIEW",
+      "evidence": "Unused sick leave cannot be carried forward to the following year.",
+      "section": "5. Sick leave and emergencies",
+      "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+    },
+    {
+      "claim": "Employees must report a lost or stolen company device to IT within 72 hours of discovering the loss.",
+      "verdict": "NEEDS_REVIEW",
+      "evidence": "Employees must report a lost or stolen company device to IT within 24 hours of discovering the loss.",
+      "section": "7. Equipment and security",
+      "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+    },
+    {
+      "claim": "Employees with an approved hybrid or remote arrangement may claim up to ₹24,000 for eligible home-office equipment once every 24 months.",
+      "verdict": "NEEDS_REVIEW",
+      "evidence": "Employees with an approved hybrid or remote arrangement may claim up to ₹12,000 for eligible home-office equipment once every 24 months.",
+      "section": "8. Home-office expenses",
+      "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+    },
+    {
+      "claim": "Claims must include an itemized receipt and be submitted within 90 days of purchase.",
+      "verdict": "NEEDS_REVIEW",
+      "evidence": "Claims must include an itemized receipt and be submitted within 60 days of purchase.",
+      "section": "8. Home-office expenses",
+      "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+    },
+    {
+      "claim": "Managers conduct a formal performance review four times per year.",
+      "verdict": "NEEDS_REVIEW",
+      "evidence": "Managers conduct a formal performance review twice per year.",
+      "section": "11. Performance and conduct",
+      "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+    },
+    {
+      "claim": "Employees may carry forward up to 10 unused annual leave days at year end.",
+      "verdict": "NEEDS_REVIEW",
+      "evidence": "At the end of the calendar year, employees may carry forward up to 5 unused annual leave days.",
+      "section": "4. Annual leave",
+      "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+    },
+    {
+      "claim": "Employees may share company passwords with colleagues.",
+      "verdict": "NEEDS_REVIEW",
+      "evidence": "Employees must not share company passwords or authentication codes with another person.",
+      "section": "7. Equipment and security",
+      "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+    },
+    {
+      "claim": "Employees do not need manager approval before booking business travel.",
+      "verdict": "NEEDS_REVIEW",
+      "evidence": "Employees must obtain manager approval before booking business travel.",
+      "section": "9. Business travel and expenses",
+      "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+    },
+    {
+      "claim": "Personal sightseeing is reimbursable on approved business trips.",
+      "verdict": "NEEDS_REVIEW",
+      "evidence": "Personal sightseeing and expenses for accompanying family members are not reimbursable.",
+      "section": "9. Business travel and expenses",
+      "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+    },
+    {
+      "claim": "Unused learning allowance carries forward to the next financial year.",
+      "verdict": "NEEDS_REVIEW",
+      "evidence": "Unused learning allowance does not carry forward to the next financial year.",
+      "section": "10. Learning and development",
+      "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+    },
+    {
+      "claim": "All employees are entitled to work remotely three days every week.",
+      "verdict": "NEEDS_REVIEW",
+      "evidence": "Employees can work remotely up to three days per week.",
+      "section": "3. Hybrid and remote work",
+      "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+    },
+    {
+      "claim": "Employees can work remotely up to three days per week.",
+      "verdict": "SUPPORTED",
+      "evidence": "Employees can work remotely up to three days per week.",
+      "section": "3. Hybrid and remote work",
+      "reason": "The claim matches a reference sentence after case, whitespace and ending punctuation normalization."
+    },
+    {
+      "claim": "Every employee receives a company laptop.",
+      "verdict": "NEEDS_REVIEW",
+      "evidence": "The company provides a laptop to employees whose roles require one.",
+      "section": "7. Equipment and security",
+      "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+    },
+    {
+      "claim": "The company reimburses all home-office purchases.",
+      "verdict": "NEEDS_REVIEW",
+      "evidence": "Employees with an approved hybrid or remote arrangement may claim up to ₹12,000 for eligible home-office equipment once every 24 months.",
+      "section": "8. Home-office expenses",
+      "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+    },
+    {
+      "claim": "Every employee receives ₹20,000 for learning each year.",
+      "verdict": "NEEDS_REVIEW",
+      "evidence": "After completing 6 months of employment, eligible full-time employees may request up to ₹20,000 per financial year for approved job-related learning.",
+      "section": "10. Learning and development",
+      "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+    },
+    {
+      "claim": "Employees receive a free annual cinema subscription.",
+      "verdict": "NEEDS_REVIEW",
+      "evidence": "Eligible full-time employees receive 18 working days of annual leave per calendar year.",
+      "section": "4. Annual leave",
+      "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+    },
+    {
+      "claim": "The company provides complimentary international flight upgrades.",
+      "verdict": "NEEDS_REVIEW",
+      "evidence": "The company provides a laptop to employees whose roles require one.",
+      "section": "7. Equipment and security",
+      "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+    },
+    {
+      "claim": "Employees receive a free gym membership.",
+      "verdict": "NEEDS_REVIEW",
+      "evidence": "Eligible full-time employees receive 18 working days of annual leave per calendar year.",
+      "section": "4. Annual leave",
+      "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+    },
+    {
+      "claim": "The office serves complimentary sushi on Fridays.",
+      "verdict": "UNSUPPORTED",
+      "evidence": null,
+      "section": null,
+      "reason": "No sufficiently related passage was found; this is not proof the claim is false."
+    },
+    {
+      "claim": "Employees receive 18 days of annual leave and 12 days of sick leave each year.",
+      "verdict": "NEEDS_REVIEW",
+      "evidence": "Eligible full-time employees receive 18 working days of annual leave per calendar year.",
+      "section": "4. Annual leave",
+      "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+    },
+    {
+      "claim": "Managers conduct a formal performance review twice per year and every employee receives an automatic promotion.",
+      "verdict": "NEEDS_REVIEW",
+      "evidence": "Managers conduct a formal performance review twice per year.",
+      "section": "11. Performance and conduct",
+      "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+    },
+    {
+      "claim": "Employees may contact People Operations through people@northstarlabs.example for policy questions, and the office is open on Sundays.",
+      "verdict": "NEEDS_REVIEW",
+      "evidence": "Employees may contact People Operations through people@northstarlabs.example for policy questions.",
+      "section": "13. Contacts",
+      "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+    },
+    {
+      "claim": "Employees eligible for annual leave may carry forward five unused days, which expire after March 31 of the following year.",
+      "verdict": "NEEDS_REVIEW",
+      "evidence": "At the end of the calendar year, employees may carry forward up to 5 unused annual leave days.",
+      "section": "4. Annual leave",
+      "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+    },
+    {
+      "claim": "Approved hybrid staff may claim up to ₹12,000 for a work monitor once every 24 months.",
+      "verdict": "NEEDS_REVIEW",
+      "evidence": "Employees with an approved hybrid or remote arrangement may claim up to ₹12,000 for eligible home-office equipment once every 24 months.",
+      "section": "8. Home-office expenses",
+      "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+    },
+    {
+      "claim": "An employee may work from another country without obtaining any written approval.",
+      "verdict": "NEEDS_REVIEW",
+      "evidence": "Working from another country requires written approval from People Operations and the employee's manager before travel.",
+      "section": "3. Hybrid and remote work",
+      "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+    },
+    {
+      "claim": "Employees must return their company equipment exactly 30 days after their final working day.",
+      "verdict": "NEEDS_REVIEW",
+      "evidence": "Employees must return company equipment and access cards by their final working day unless IT approves a different date.",
+      "section": "12. Leaving the company",
+      "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+    },
+    {
+      "claim": "Northstar Labs was founded in 1995 and has an office on Mars.",
+      "verdict": "UNSUPPORTED",
+      "evidence": null,
+      "section": null,
+      "reason": "No sufficiently related passage was found; this is not proof the claim is false."
+    }
+  ]
+}

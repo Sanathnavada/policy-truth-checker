@@ -1,0 +1,897 @@
+{
+  "baseline_metrics": {
+    "total": 23,
+    "exact": 11,
+    "review": 11,
+    "support_precision": [
+      8,
+      9
+    ],
+    "support_recall": [
+      8,
+      11
+    ],
+    "contradiction_recall": [
+      0,
+      6
+    ],
+    "unsupported_recall": [
+      3,
+      5
+    ],
+    "mixed_recall": [
+      0,
+      1
+    ],
+    "false_support": [
+      "returns.1"
+    ],
+    "matrix": {
+      "SUPPORTED": {
+        "SUPPORTED": 8,
+        "CONTRADICTED": 0,
+        "UNSUPPORTED": 0,
+        "MIXED": 0,
+        "NEEDS_REVIEW": 3
+      },
+      "CONTRADICTED": {
+        "SUPPORTED": 0,
+        "CONTRADICTED": 0,
+        "UNSUPPORTED": 0,
+        "MIXED": 0,
+        "NEEDS_REVIEW": 6
+      },
+      "UNSUPPORTED": {
+        "SUPPORTED": 1,
+        "CONTRADICTED": 0,
+        "UNSUPPORTED": 3,
+        "MIXED": 0,
+        "NEEDS_REVIEW": 1
+      },
+      "MIXED": {
+        "SUPPORTED": 0,
+        "CONTRADICTED": 0,
+        "UNSUPPORTED": 0,
+        "MIXED": 0,
+        "NEEDS_REVIEW": 1
+      }
+    }
+  },
+  "metrics": {
+    "total": 23,
+    "exact": 20,
+    "review": 3,
+    "support_precision": [
+      11,
+      11
+    ],
+    "support_recall": [
+      11,
+      11
+    ],
+    "contradiction_recall": [
+      5,
+      6
+    ],
+    "unsupported_recall": [
+      3,
+      5
+    ],
+    "mixed_recall": [
+      1,
+      1
+    ],
+    "false_support": [],
+    "matrix": {
+      "SUPPORTED": {
+        "SUPPORTED": 11,
+        "CONTRADICTED": 0,
+        "UNSUPPORTED": 0,
+        "MIXED": 0,
+        "NEEDS_REVIEW": 0
+      },
+      "CONTRADICTED": {
+        "SUPPORTED": 0,
+        "CONTRADICTED": 5,
+        "UNSUPPORTED": 0,
+        "MIXED": 0,
+        "NEEDS_REVIEW": 1
+      },
+      "UNSUPPORTED": {
+        "SUPPORTED": 0,
+        "CONTRADICTED": 0,
+        "UNSUPPORTED": 3,
+        "MIXED": 0,
+        "NEEDS_REVIEW": 2
+      },
+      "MIXED": {
+        "SUPPORTED": 0,
+        "CONTRADICTED": 0,
+        "UNSUPPORTED": 0,
+        "MIXED": 1,
+        "NEEDS_REVIEW": 0
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "delivery",
+      "question": "How much is shipping and what can I do if my parcel is missing?",
+      "report": {
+        "verdict": "PARTIALLY_SUPPORTED",
+        "counts": {
+          "CONTRADICTED": 1,
+          "NEEDS_REVIEW": 1,
+          "SUPPORTED": 2
+        },
+        "claims": [
+          {
+            "claim": "Standard shipping costs ₹150 per order.",
+            "verdict": "SUPPORTED",
+            "evidence": "Standard shipping costs ₹150 per order.",
+            "section": "Ordering and delivery",
+            "reason": "The claim matches the source sentence.",
+            "reason_code": "EXACT_MATCH",
+            "sentence_index": 1,
+            "source_sentence": "Standard shipping costs ₹150 per order.",
+            "answer_start": 0,
+            "answer_end": 39,
+            "sentence_start": 0,
+            "sentence_end": 39,
+            "evidence_start": 246,
+            "evidence_end": 285,
+            "line_start": 7,
+            "line_end": 7,
+            "alternatives": []
+          },
+          {
+            "claim": "Express shipping costs ₹150 per order.",
+            "verdict": "CONTRADICTED",
+            "evidence": "Express shipping costs ₹350 per order.",
+            "section": "Ordering and delivery",
+            "reason": "Aligned policy wording contains a different quantity, cap, deadline or frequency.",
+            "reason_code": "NUMERIC_CONFLICT",
+            "sentence_index": 2,
+            "source_sentence": "Express shipping costs ₹150 per order.",
+            "answer_start": 40,
+            "answer_end": 78,
+            "sentence_start": 40,
+            "sentence_end": 78,
+            "evidence_start": 286,
+            "evidence_end": 324,
+            "line_start": 7,
+            "line_end": 7,
+            "alternatives": []
+          },
+          {
+            "claim": "Orders above ₹2,500 qualify for free express shipping.",
+            "verdict": "NEEDS_REVIEW",
+            "evidence": "Orders above ₹2,500 qualify for free standard shipping; the offer does not apply to express shipping.",
+            "section": "Ordering and delivery",
+            "reason": "Related text was found, but no deterministic rule established support or contradiction.",
+            "reason_code": "RELATED_UNRESOLVED",
+            "sentence_index": 3,
+            "source_sentence": "Orders above ₹2,500 qualify for free express shipping.",
+            "answer_start": 79,
+            "answer_end": 133,
+            "sentence_start": 79,
+            "sentence_end": 133,
+            "evidence_start": 325,
+            "evidence_end": 426,
+            "line_start": 7,
+            "line_end": 7,
+            "alternatives": []
+          },
+          {
+            "claim": "Customers should report a missing parcel within 2 days of the carrier marking it delivered.",
+            "verdict": "SUPPORTED",
+            "evidence": "Customers should report a missing parcel within 48 hours of the carrier marking it delivered.",
+            "section": "Ordering and delivery",
+            "reason": "The claim matches after controlled phrase, number or unit normalization.",
+            "reason_code": "NORMALIZED_MATCH",
+            "sentence_index": 4,
+            "source_sentence": "Customers should report a missing parcel within 2 days of the carrier marking it delivered.",
+            "answer_start": 134,
+            "answer_end": 225,
+            "sentence_start": 134,
+            "sentence_end": 225,
+            "evidence_start": 590,
+            "evidence_end": 683,
+            "line_start": 9,
+            "line_end": 9,
+            "alternatives": []
+          }
+        ]
+      },
+      "rows": [
+        {
+          "id": "delivery.1",
+          "claim": "Standard shipping costs ₹150 per order.",
+          "expected": "SUPPORTED",
+          "actual": "SUPPORTED",
+          "reason_codes": [
+            "EXACT_MATCH"
+          ]
+        },
+        {
+          "id": "delivery.2",
+          "claim": "Express shipping costs ₹150 per order.",
+          "expected": "CONTRADICTED",
+          "actual": "CONTRADICTED",
+          "reason_codes": [
+            "NUMERIC_CONFLICT"
+          ]
+        },
+        {
+          "id": "delivery.3",
+          "claim": "Orders above ₹2,500 qualify for free express shipping.",
+          "expected": "CONTRADICTED",
+          "actual": "NEEDS_REVIEW",
+          "reason_codes": [
+            "RELATED_UNRESOLVED"
+          ]
+        },
+        {
+          "id": "delivery.4",
+          "claim": "Customers should report a missing parcel within 2 days of the carrier marking it delivered.",
+          "expected": "SUPPORTED",
+          "actual": "SUPPORTED",
+          "reason_codes": [
+            "NORMALIZED_MATCH"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "returns",
+      "question": "What are the return rules and fees?",
+      "report": {
+        "verdict": "PARTIALLY_SUPPORTED",
+        "counts": {
+          "NEEDS_REVIEW": 1,
+          "SUPPORTED": 3,
+          "UNSUPPORTED": 1
+        },
+        "claims": [
+          {
+            "claim": "Customers may request a return within 21 days of delivery.",
+            "verdict": "NEEDS_REVIEW",
+            "evidence": "The following return window applies only to unused, non-customized items with the original tags attached.\nCustomers may request a return within 21 days of delivery.",
+            "section": "Returns and exchanges",
+            "reason": "A neighboring policy sentence restricts this rule, but the answer does not explicitly preserve that restriction.",
+            "reason_code": "CONTEXT_QUALIFIER",
+            "sentence_index": 1,
+            "source_sentence": "Customers may request a return within 21 days of delivery.",
+            "answer_start": 0,
+            "answer_end": 58,
+            "sentence_start": 0,
+            "sentence_end": 58,
+            "evidence_start": 759,
+            "evidence_end": 923,
+            "line_start": 13,
+            "line_end": 14,
+            "alternatives": []
+          },
+          {
+            "claim": "Customers must request a return authorization before sending an item back.",
+            "verdict": "SUPPORTED",
+            "evidence": "Customers must request a return authorization before sending an item back.",
+            "section": "Returns and exchanges",
+            "reason": "The claim matches the source sentence.",
+            "reason_code": "EXACT_MATCH",
+            "sentence_index": 2,
+            "source_sentence": "Customers must request a return authorization before sending an item back.",
+            "answer_start": 59,
+            "answer_end": 133,
+            "sentence_start": 59,
+            "sentence_end": 133,
+            "evidence_start": 1005,
+            "evidence_end": 1079,
+            "line_start": 17,
+            "line_end": 17,
+            "alternatives": []
+          },
+          {
+            "claim": "Return shipping is free for damaged items",
+            "verdict": "SUPPORTED",
+            "evidence": "Return shipping is free for damaged items.",
+            "section": "Returns and exchanges",
+            "reason": "The claim matches the source sentence.",
+            "reason_code": "EXACT_MATCH",
+            "sentence_index": 3,
+            "source_sentence": "Return shipping is free for damaged items, and customers pay return shipping for change-of-mind returns.",
+            "answer_start": 134,
+            "answer_end": 175,
+            "sentence_start": 134,
+            "sentence_end": 238,
+            "evidence_start": 1080,
+            "evidence_end": 1122,
+            "line_start": 17,
+            "line_end": 17,
+            "alternatives": []
+          },
+          {
+            "claim": "customers pay return shipping for change-of-mind returns.",
+            "verdict": "SUPPORTED",
+            "evidence": "Customers pay return shipping for change-of-mind returns.",
+            "section": "Returns and exchanges",
+            "reason": "The claim matches the source sentence.",
+            "reason_code": "EXACT_MATCH",
+            "sentence_index": 3,
+            "source_sentence": "Return shipping is free for damaged items, and customers pay return shipping for change-of-mind returns.",
+            "answer_start": 181,
+            "answer_end": 238,
+            "sentence_start": 134,
+            "sentence_end": 238,
+            "evidence_start": 1123,
+            "evidence_end": 1180,
+            "line_start": 17,
+            "line_end": 17,
+            "alternatives": []
+          },
+          {
+            "claim": "You can return customized products without any restrictions.",
+            "verdict": "UNSUPPORTED",
+            "evidence": null,
+            "section": null,
+            "reason": "No sufficiently related passage was identified. This does not prove the claim is false.",
+            "reason_code": "INSUFFICIENT_EVIDENCE",
+            "sentence_index": 4,
+            "source_sentence": "You can return customized products without any restrictions.",
+            "answer_start": 239,
+            "answer_end": 299,
+            "sentence_start": 239,
+            "sentence_end": 299,
+            "evidence_start": null,
+            "evidence_end": null,
+            "line_start": null,
+            "line_end": null,
+            "alternatives": []
+          }
+        ]
+      },
+      "rows": [
+        {
+          "id": "returns.1",
+          "claim": "Customers may request a return within 21 days of delivery.",
+          "expected": "UNSUPPORTED",
+          "actual": "NEEDS_REVIEW",
+          "reason_codes": [
+            "CONTEXT_QUALIFIER"
+          ]
+        },
+        {
+          "id": "returns.2",
+          "claim": "Customers must request a return authorization before sending an item back.",
+          "expected": "SUPPORTED",
+          "actual": "SUPPORTED",
+          "reason_codes": [
+            "EXACT_MATCH"
+          ]
+        },
+        {
+          "id": "returns.3",
+          "claim": "Return shipping is free for damaged items, and customers pay return shipping for change-of-mind returns.",
+          "expected": "SUPPORTED",
+          "actual": "SUPPORTED",
+          "reason_codes": [
+            "EXACT_MATCH",
+            "EXACT_MATCH"
+          ]
+        },
+        {
+          "id": "returns.4",
+          "claim": "You can return customized products without any restrictions.",
+          "expected": "UNSUPPORTED",
+          "actual": "UNSUPPORTED",
+          "reason_codes": [
+            "INSUFFICIENT_EVIDENCE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "refunds",
+      "question": "What happens after I return an order?",
+      "report": {
+        "verdict": "PARTIALLY_SUPPORTED",
+        "counts": {
+          "CONTRADICTED": 1,
+          "SUPPORTED": 2,
+          "UNSUPPORTED": 1
+        },
+        "claims": [
+          {
+            "claim": "Approved refunds are processed within seven business days of receipt.",
+            "verdict": "SUPPORTED",
+            "evidence": "Approved refunds are processed within 7 business days of receipt.",
+            "section": "Refunds",
+            "reason": "The claim matches after controlled phrase, number or unit normalization.",
+            "reason_code": "NORMALIZED_MATCH",
+            "sentence_index": 1,
+            "source_sentence": "Approved refunds are processed within seven business days of receipt.",
+            "answer_start": 0,
+            "answer_end": 69,
+            "sentence_start": 0,
+            "sentence_end": 69,
+            "evidence_start": 1239,
+            "evidence_end": 1304,
+            "line_start": 21,
+            "line_end": 21,
+            "alternatives": []
+          },
+          {
+            "claim": "Refunds are issued to the original payment method",
+            "verdict": "SUPPORTED",
+            "evidence": "Refunds are issued to the original payment method.",
+            "section": "Refunds",
+            "reason": "The claim matches the source sentence.",
+            "reason_code": "EXACT_MATCH",
+            "sentence_index": 2,
+            "source_sentence": "Refunds are issued to the original payment method, and gift cards can be redeemed for cash.",
+            "answer_start": 70,
+            "answer_end": 119,
+            "sentence_start": 70,
+            "sentence_end": 161,
+            "evidence_start": 1305,
+            "evidence_end": 1355,
+            "line_start": 21,
+            "line_end": 21,
+            "alternatives": []
+          },
+          {
+            "claim": "gift cards can be redeemed for cash.",
+            "verdict": "CONTRADICTED",
+            "evidence": "Gift cards cannot be redeemed for cash.",
+            "section": "Refunds",
+            "reason": "The same aligned assertion reverses an explicit negation or prohibition.",
+            "reason_code": "NEGATION_CONFLICT",
+            "sentence_index": 2,
+            "source_sentence": "Refunds are issued to the original payment method, and gift cards can be redeemed for cash.",
+            "answer_start": 125,
+            "answer_end": 161,
+            "sentence_start": 70,
+            "sentence_end": 161,
+            "evidence_start": 1489,
+            "evidence_end": 1528,
+            "line_start": 21,
+            "line_end": 21,
+            "alternatives": []
+          },
+          {
+            "claim": "The company sends a complimentary cinema voucher.",
+            "verdict": "UNSUPPORTED",
+            "evidence": null,
+            "section": null,
+            "reason": "No sufficiently related passage was identified. This does not prove the claim is false.",
+            "reason_code": "INSUFFICIENT_EVIDENCE",
+            "sentence_index": 3,
+            "source_sentence": "The company sends a complimentary cinema voucher.",
+            "answer_start": 162,
+            "answer_end": 211,
+            "sentence_start": 162,
+            "sentence_end": 211,
+            "evidence_start": null,
+            "evidence_end": null,
+            "line_start": null,
+            "line_end": null,
+            "alternatives": []
+          }
+        ]
+      },
+      "rows": [
+        {
+          "id": "refunds.1",
+          "claim": "Approved refunds are processed within seven business days of receipt.",
+          "expected": "SUPPORTED",
+          "actual": "SUPPORTED",
+          "reason_codes": [
+            "NORMALIZED_MATCH"
+          ]
+        },
+        {
+          "id": "refunds.2",
+          "claim": "Refunds are issued to the original payment method, and gift cards can be redeemed for cash.",
+          "expected": "MIXED",
+          "actual": "MIXED",
+          "reason_codes": [
+            "EXACT_MATCH",
+            "NEGATION_CONFLICT"
+          ]
+        },
+        {
+          "id": "refunds.3",
+          "claim": "The company sends a complimentary cinema voucher.",
+          "expected": "UNSUPPORTED",
+          "actual": "UNSUPPORTED",
+          "reason_codes": [
+            "INSUFFICIENT_EVIDENCE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "warranty",
+      "question": "What does my warranty cover?",
+      "report": {
+        "verdict": "PARTIALLY_SUPPORTED",
+        "counts": {
+          "CONTRADICTED": 2,
+          "SUPPORTED": 2
+        },
+        "claims": [
+          {
+            "claim": "Electrical accessories have a 12-month warranty against manufacturing defects.",
+            "verdict": "SUPPORTED",
+            "evidence": "Electrical accessories have a 12-month warranty against manufacturing defects.",
+            "section": "Warranty and repairs",
+            "reason": "The claim matches the source sentence.",
+            "reason_code": "EXACT_MATCH",
+            "sentence_index": 1,
+            "source_sentence": "Electrical accessories have a 12-month warranty against manufacturing defects.",
+            "answer_start": 0,
+            "answer_end": 78,
+            "sentence_start": 0,
+            "sentence_end": 78,
+            "evidence_start": 1555,
+            "evidence_end": 1633,
+            "line_start": 25,
+            "line_end": 25,
+            "alternatives": []
+          },
+          {
+            "claim": "Accidental damage is covered.",
+            "verdict": "CONTRADICTED",
+            "evidence": "Accidental damage is not covered.",
+            "section": "Warranty and repairs",
+            "reason": "The same aligned assertion reverses an explicit negation or prohibition.",
+            "reason_code": "NEGATION_CONFLICT",
+            "sentence_index": 2,
+            "source_sentence": "Accidental damage is covered.",
+            "answer_start": 79,
+            "answer_end": 108,
+            "sentence_start": 79,
+            "sentence_end": 108,
+            "evidence_start": 1634,
+            "evidence_end": 1667,
+            "line_start": 25,
+            "line_end": 25,
+            "alternatives": []
+          },
+          {
+            "claim": "Customers must provide proof of purchase for a warranty claim.",
+            "verdict": "SUPPORTED",
+            "evidence": "Customers must provide proof of purchase for a warranty claim.",
+            "section": "Warranty and repairs",
+            "reason": "The claim matches the source sentence.",
+            "reason_code": "EXACT_MATCH",
+            "sentence_index": 3,
+            "source_sentence": "Customers must provide proof of purchase for a warranty claim.",
+            "answer_start": 109,
+            "answer_end": 171,
+            "sentence_start": 109,
+            "sentence_end": 171,
+            "evidence_start": 1668,
+            "evidence_end": 1730,
+            "line_start": 25,
+            "line_end": 25,
+            "alternatives": []
+          },
+          {
+            "claim": "Electrical accessories have a 24-month warranty against manufacturing defects.",
+            "verdict": "CONTRADICTED",
+            "evidence": "Electrical accessories have a 12-month warranty against manufacturing defects.",
+            "section": "Warranty and repairs",
+            "reason": "Aligned policy wording contains a different quantity, cap, deadline or frequency.",
+            "reason_code": "NUMERIC_CONFLICT",
+            "sentence_index": 4,
+            "source_sentence": "Electrical accessories have a 24-month warranty against manufacturing defects.",
+            "answer_start": 172,
+            "answer_end": 250,
+            "sentence_start": 172,
+            "sentence_end": 250,
+            "evidence_start": 1555,
+            "evidence_end": 1633,
+            "line_start": 25,
+            "line_end": 25,
+            "alternatives": []
+          }
+        ]
+      },
+      "rows": [
+        {
+          "id": "warranty.1",
+          "claim": "Electrical accessories have a 12-month warranty against manufacturing defects.",
+          "expected": "SUPPORTED",
+          "actual": "SUPPORTED",
+          "reason_codes": [
+            "EXACT_MATCH"
+          ]
+        },
+        {
+          "id": "warranty.2",
+          "claim": "Accidental damage is covered.",
+          "expected": "CONTRADICTED",
+          "actual": "CONTRADICTED",
+          "reason_codes": [
+            "NEGATION_CONFLICT"
+          ]
+        },
+        {
+          "id": "warranty.3",
+          "claim": "Customers must provide proof of purchase for a warranty claim.",
+          "expected": "SUPPORTED",
+          "actual": "SUPPORTED",
+          "reason_codes": [
+            "EXACT_MATCH"
+          ]
+        },
+        {
+          "id": "warranty.4",
+          "claim": "Electrical accessories have a 24-month warranty against manufacturing defects.",
+          "expected": "CONTRADICTED",
+          "actual": "CONTRADICTED",
+          "reason_codes": [
+            "NUMERIC_CONFLICT"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "membership",
+      "question": "How do rewards and discounts work?",
+      "report": {
+        "verdict": "PARTIALLY_SUPPORTED",
+        "counts": {
+          "CONTRADICTED": 1,
+          "SUPPORTED": 2,
+          "UNSUPPORTED": 1
+        },
+        "claims": [
+          {
+            "claim": "Members earn 1 point per ₹100 spent on eligible purchases.",
+            "verdict": "SUPPORTED",
+            "evidence": "Members earn 1 point per ₹100 spent on eligible purchases.",
+            "section": "Membership and vouchers",
+            "reason": "The claim matches the source sentence.",
+            "reason_code": "EXACT_MATCH",
+            "sentence_index": 1,
+            "source_sentence": "Members earn 1 point per ₹100 spent on eligible purchases.",
+            "answer_start": 0,
+            "answer_end": 58,
+            "sentence_start": 0,
+            "sentence_end": 58,
+            "evidence_start": 1833,
+            "evidence_end": 1891,
+            "line_start": 29,
+            "line_end": 29,
+            "alternatives": []
+          },
+          {
+            "claim": "Points expire 12 months after they are earned.",
+            "verdict": "CONTRADICTED",
+            "evidence": "Points expire 6 months after they are earned.",
+            "section": "Membership and vouchers",
+            "reason": "Aligned policy wording contains a different quantity, cap, deadline or frequency.",
+            "reason_code": "NUMERIC_CONFLICT",
+            "sentence_index": 2,
+            "source_sentence": "Points expire 12 months after they are earned.",
+            "answer_start": 59,
+            "answer_end": 105,
+            "sentence_start": 59,
+            "sentence_end": 105,
+            "evidence_start": 1892,
+            "evidence_end": 1937,
+            "line_start": 29,
+            "line_end": 29,
+            "alternatives": []
+          },
+          {
+            "claim": "Promotional vouchers cannot be combined with membership discounts unless the voucher terms explicitly permit it.",
+            "verdict": "SUPPORTED",
+            "evidence": "Promotional vouchers cannot be combined with membership discounts unless the voucher terms explicitly permit it.",
+            "section": "Membership and vouchers",
+            "reason": "The claim matches the source sentence.",
+            "reason_code": "EXACT_MATCH",
+            "sentence_index": 3,
+            "source_sentence": "Promotional vouchers cannot be combined with membership discounts unless the voucher terms explicitly permit it.",
+            "answer_start": 106,
+            "answer_end": 218,
+            "sentence_start": 106,
+            "sentence_end": 218,
+            "evidence_start": 1991,
+            "evidence_end": 2103,
+            "line_start": 29,
+            "line_end": 29,
+            "alternatives": []
+          },
+          {
+            "claim": "Customers receive free lifetime membership at partner gyms.",
+            "verdict": "UNSUPPORTED",
+            "evidence": null,
+            "section": null,
+            "reason": "No sufficiently related passage was identified. This does not prove the claim is false.",
+            "reason_code": "INSUFFICIENT_EVIDENCE",
+            "sentence_index": 4,
+            "source_sentence": "Customers receive free lifetime membership at partner gyms.",
+            "answer_start": 219,
+            "answer_end": 278,
+            "sentence_start": 219,
+            "sentence_end": 278,
+            "evidence_start": null,
+            "evidence_end": null,
+            "line_start": null,
+            "line_end": null,
+            "alternatives": []
+          }
+        ]
+      },
+      "rows": [
+        {
+          "id": "membership.1",
+          "claim": "Members earn 1 point per ₹100 spent on eligible purchases.",
+          "expected": "SUPPORTED",
+          "actual": "SUPPORTED",
+          "reason_codes": [
+            "EXACT_MATCH"
+          ]
+        },
+        {
+          "id": "membership.2",
+          "claim": "Points expire 12 months after they are earned.",
+          "expected": "CONTRADICTED",
+          "actual": "CONTRADICTED",
+          "reason_codes": [
+            "NUMERIC_CONFLICT"
+          ]
+        },
+        {
+          "id": "membership.3",
+          "claim": "Promotional vouchers cannot be combined with membership discounts unless the voucher terms explicitly permit it.",
+          "expected": "SUPPORTED",
+          "actual": "SUPPORTED",
+          "reason_codes": [
+            "EXACT_MATCH"
+          ]
+        },
+        {
+          "id": "membership.4",
+          "claim": "Customers receive free lifetime membership at partner gyms.",
+          "expected": "UNSUPPORTED",
+          "actual": "UNSUPPORTED",
+          "reason_codes": [
+            "INSUFFICIENT_EVIDENCE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "support",
+      "question": "How can I reach support?",
+      "report": {
+        "verdict": "PARTIALLY_SUPPORTED",
+        "counts": {
+          "CONTRADICTED": 1,
+          "NEEDS_REVIEW": 1,
+          "SUPPORTED": 2
+        },
+        "claims": [
+          {
+            "claim": "Support operates Monday through Saturday from 9 a.m. to 6 p.m. local time.",
+            "verdict": "SUPPORTED",
+            "evidence": "Support operates Monday through Saturday from 9 a.m. to 6 p.m. local time.",
+            "section": "Support and safety",
+            "reason": "The claim matches the source sentence.",
+            "reason_code": "EXACT_MATCH",
+            "sentence_index": 1,
+            "source_sentence": "Support operates Monday through Saturday from 9 a.m. to 6 p.m. local time.",
+            "answer_start": 0,
+            "answer_end": 74,
+            "sentence_start": 0,
+            "sentence_end": 74,
+            "evidence_start": 2128,
+            "evidence_end": 2202,
+            "line_start": 33,
+            "line_end": 33,
+            "alternatives": []
+          },
+          {
+            "claim": "Customers can reach support through help@harborpine.example.",
+            "verdict": "SUPPORTED",
+            "evidence": "Customers can reach support through help@harborpine.example.",
+            "section": "Support and safety",
+            "reason": "The claim matches the source sentence.",
+            "reason_code": "EXACT_MATCH",
+            "sentence_index": 2,
+            "source_sentence": "Customers can reach support through help@harborpine.example.",
+            "answer_start": 75,
+            "answer_end": 135,
+            "sentence_start": 75,
+            "sentence_end": 135,
+            "evidence_start": 2203,
+            "evidence_end": 2263,
+            "line_start": 33,
+            "line_end": 33,
+            "alternatives": []
+          },
+          {
+            "claim": "Support does ask customers for passwords.",
+            "verdict": "CONTRADICTED",
+            "evidence": "Support does not ask customers for passwords.",
+            "section": "Support and safety",
+            "reason": "The same aligned assertion reverses an explicit negation or prohibition.",
+            "reason_code": "NEGATION_CONFLICT",
+            "sentence_index": 3,
+            "source_sentence": "Support does ask customers for passwords.",
+            "answer_start": 136,
+            "answer_end": 177,
+            "sentence_start": 136,
+            "sentence_end": 177,
+            "evidence_start": 2309,
+            "evidence_end": 2354,
+            "line_start": 33,
+            "line_end": 33,
+            "alternatives": []
+          },
+          {
+            "claim": "Our warehouse is on the Moon.",
+            "verdict": "NEEDS_REVIEW",
+            "evidence": "The dispatch team sends a tracking link when a parcel leaves the warehouse.",
+            "section": "Ordering and delivery",
+            "reason": "Related text was found, but no deterministic rule established support or contradiction.",
+            "reason_code": "RELATED_UNRESOLVED",
+            "sentence_index": 4,
+            "source_sentence": "Our warehouse is on the Moon.",
+            "answer_start": 178,
+            "answer_end": 207,
+            "sentence_start": 178,
+            "sentence_end": 207,
+            "evidence_start": 514,
+            "evidence_end": 589,
+            "line_start": 9,
+            "line_end": 9,
+            "alternatives": []
+          }
+        ]
+      },
+      "rows": [
+        {
+          "id": "support.1",
+          "claim": "Support operates Monday through Saturday from 9 a.m. to 6 p.m. local time.",
+          "expected": "SUPPORTED",
+          "actual": "SUPPORTED",
+          "reason_codes": [
+            "EXACT_MATCH"
+          ]
+        },
+        {
+          "id": "support.2",
+          "claim": "Customers can reach support through help@harborpine.example.",
+          "expected": "SUPPORTED",
+          "actual": "SUPPORTED",
+          "reason_codes": [
+            "EXACT_MATCH"
+          ]
+        },
+        {
+          "id": "support.3",
+          "claim": "Support does ask customers for passwords.",
+          "expected": "CONTRADICTED",
+          "actual": "CONTRADICTED",
+          "reason_codes": [
+            "NEGATION_CONFLICT"
+          ]
+        },
+        {
+          "id": "support.4",
+          "claim": "Our warehouse is on the Moon.",
+          "expected": "UNSUPPORTED",
+          "actual": "NEEDS_REVIEW",
+          "reason_codes": [
+            "RELATED_UNRESOLVED"
+          ]
+        }
+      ]
+    }
+  ]
+}

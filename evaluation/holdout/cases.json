@@ -1,0 +1,67 @@
+[
+  {
+    "id": "delivery",
+    "question": "How much is shipping and what can I do if my parcel is missing?",
+    "answer": "Standard shipping costs ₹150 per order. Express shipping costs ₹150 per order. Orders above ₹2,500 qualify for free express shipping. Customers should report a missing parcel within 2 days of the carrier marking it delivered.",
+    "expected": [
+      "SUPPORTED",
+      "CONTRADICTED",
+      "CONTRADICTED",
+      "SUPPORTED"
+    ]
+  },
+  {
+    "id": "returns",
+    "question": "What are the return rules and fees?",
+    "answer": "Customers may request a return within 21 days of delivery. Customers must request a return authorization before sending an item back. Return shipping is free for damaged items, and customers pay return shipping for change-of-mind returns. You can return customized products without any restrictions.",
+    "expected": [
+      "UNSUPPORTED",
+      "SUPPORTED",
+      "SUPPORTED",
+      "UNSUPPORTED"
+    ]
+  },
+  {
+    "id": "refunds",
+    "question": "What happens after I return an order?",
+    "answer": "Approved refunds are processed within seven business days of receipt. Refunds are issued to the original payment method, and gift cards can be redeemed for cash. The company sends a complimentary cinema voucher.",
+    "expected": [
+      "SUPPORTED",
+      "MIXED",
+      "UNSUPPORTED"
+    ]
+  },
+  {
+    "id": "warranty",
+    "question": "What does my warranty cover?",
+    "answer": "Electrical accessories have a 12-month warranty against manufacturing defects. Accidental damage is covered. Customers must provide proof of purchase for a warranty claim. Electrical accessories have a 24-month warranty against manufacturing defects.",
+    "expected": [
+      "SUPPORTED",
+      "CONTRADICTED",
+      "SUPPORTED",
+      "CONTRADICTED"
+    ]
+  },
+  {
+    "id": "membership",
+    "question": "How do rewards and discounts work?",
+    "answer": "Members earn 1 point per ₹100 spent on eligible purchases. Points expire 12 months after they are earned. Promotional vouchers cannot be combined with membership discounts unless the voucher terms explicitly permit it. Customers receive free lifetime membership at partner gyms.",
+    "expected": [
+      "SUPPORTED",
+      "CONTRADICTED",
+      "SUPPORTED",
+      "UNSUPPORTED"
+    ]
+  },
+  {
+    "id": "support",
+    "question": "How can I reach support?",
+    "answer": "Support operates Monday through Saturday from 9 a.m. to 6 p.m. local time. Customers can reach support through help@harborpine.example. Support does ask customers for passwords. Our warehouse is on the Moon.",
+    "expected": [
+      "SUPPORTED",
+      "SUPPORTED",
+      "CONTRADICTED",
+      "UNSUPPORTED"
+    ]
+  }
+]

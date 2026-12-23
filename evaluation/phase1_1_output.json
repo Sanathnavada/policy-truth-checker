@@ -1,0 +1,1519 @@
+{
+  "baseline_metrics": {
+    "total": 45,
+    "exact": 10,
+    "review": 34,
+    "support_precision": [
+      8,
+      9
+    ],
+    "support_recall": [
+      8,
+      18
+    ],
+    "contradiction_recall": [
+      0,
+      14
+    ],
+    "unsupported_recall": [
+      2,
+      10
+    ],
+    "mixed_recall": [
+      0,
+      3
+    ],
+    "false_support": [
+      30
+    ],
+    "matrix": {
+      "SUPPORTED": {
+        "SUPPORTED": 8,
+        "CONTRADICTED": 0,
+        "UNSUPPORTED": 0,
+        "MIXED": 0,
+        "NEEDS_REVIEW": 10
+      },
+      "CONTRADICTED": {
+        "SUPPORTED": 0,
+        "CONTRADICTED": 0,
+        "UNSUPPORTED": 0,
+        "MIXED": 0,
+        "NEEDS_REVIEW": 14
+      },
+      "UNSUPPORTED": {
+        "SUPPORTED": 1,
+        "CONTRADICTED": 0,
+        "UNSUPPORTED": 2,
+        "MIXED": 0,
+        "NEEDS_REVIEW": 7
+      },
+      "MIXED": {
+        "SUPPORTED": 0,
+        "CONTRADICTED": 0,
+        "UNSUPPORTED": 0,
+        "MIXED": 0,
+        "NEEDS_REVIEW": 3
+      }
+    }
+  },
+  "metrics": {
+    "total": 45,
+    "exact": 24,
+    "review": 21,
+    "support_precision": [
+      8,
+      8
+    ],
+    "support_recall": [
+      8,
+      18
+    ],
+    "contradiction_recall": [
+      9,
+      14
+    ],
+    "unsupported_recall": [
+      5,
+      10
+    ],
+    "mixed_recall": [
+      2,
+      3
+    ],
+    "false_support": [],
+    "matrix": {
+      "SUPPORTED": {
+        "SUPPORTED": 8,
+        "CONTRADICTED": 0,
+        "UNSUPPORTED": 0,
+        "MIXED": 0,
+        "NEEDS_REVIEW": 10
+      },
+      "CONTRADICTED": {
+        "SUPPORTED": 0,
+        "CONTRADICTED": 9,
+        "UNSUPPORTED": 0,
+        "MIXED": 0,
+        "NEEDS_REVIEW": 5
+      },
+      "UNSUPPORTED": {
+        "SUPPORTED": 0,
+        "CONTRADICTED": 0,
+        "UNSUPPORTED": 5,
+        "MIXED": 0,
+        "NEEDS_REVIEW": 5
+      },
+      "MIXED": {
+        "SUPPORTED": 0,
+        "CONTRADICTED": 0,
+        "UNSUPPORTED": 0,
+        "MIXED": 2,
+        "NEEDS_REVIEW": 1
+      }
+    }
+  },
+  "report": {
+    "verdict": "PARTIALLY_SUPPORTED",
+    "counts": {
+      "CONTRADICTED": 9,
+      "NEEDS_REVIEW": 21,
+      "SUPPORTED": 10,
+      "UNSUPPORTED": 7
+    },
+    "claims": [
+      {
+        "claim": "Eligible full-time employees receive 18 working days of annual leave per calendar year.",
+        "verdict": "SUPPORTED",
+        "evidence": "Eligible full-time employees receive 18 working days of annual leave per calendar year.",
+        "section": "4. Annual leave",
+        "reason": "The claim matches the source sentence.",
+        "reason_code": "EXACT_MATCH",
+        "sentence_index": 1,
+        "source_sentence": "Eligible full-time employees receive 18 working days of annual leave per calendar year.",
+        "answer_start": 0,
+        "answer_end": 87,
+        "sentence_start": 0,
+        "sentence_end": 87,
+        "evidence_start": 2229,
+        "evidence_end": 2316,
+        "line_start": 33,
+        "line_end": 33,
+        "alternatives": []
+      },
+      {
+        "claim": "Annual leave is credited monthly at a rate of 1.5 days.",
+        "verdict": "SUPPORTED",
+        "evidence": "Annual leave is credited monthly at a rate of 1.5 days.",
+        "section": "4. Annual leave",
+        "reason": "The claim matches the source sentence.",
+        "reason_code": "EXACT_MATCH",
+        "sentence_index": 2,
+        "source_sentence": "Annual leave is credited monthly at a rate of 1.5 days.",
+        "answer_start": 88,
+        "answer_end": 143,
+        "sentence_start": 88,
+        "sentence_end": 143,
+        "evidence_start": 2317,
+        "evidence_end": 2372,
+        "line_start": 34,
+        "line_end": 34,
+        "alternatives": []
+      },
+      {
+        "claim": "Unused sick leave cannot be carried forward to the following year.",
+        "verdict": "SUPPORTED",
+        "evidence": "Unused sick leave cannot be carried forward to the following year.",
+        "section": "5. Sick leave and emergencies",
+        "reason": "The claim matches the source sentence.",
+        "reason_code": "EXACT_MATCH",
+        "sentence_index": 3,
+        "source_sentence": "Unused sick leave cannot be carried forward to the following year.",
+        "answer_start": 144,
+        "answer_end": 210,
+        "sentence_start": 144,
+        "sentence_end": 210,
+        "evidence_start": 3380,
+        "evidence_end": 3446,
+        "line_start": 48,
+        "line_end": 48,
+        "alternatives": []
+      },
+      {
+        "claim": "Working from another country requires written approval from People Operations and the employee's manager before travel.",
+        "verdict": "SUPPORTED",
+        "evidence": "Working from another country requires written approval from People Operations and the employee's manager before travel.",
+        "section": "3. Hybrid and remote work",
+        "reason": "The claim matches the source sentence.",
+        "reason_code": "EXACT_MATCH",
+        "sentence_index": 4,
+        "source_sentence": "Working from another country requires written approval from People Operations and the employee's manager before travel.",
+        "answer_start": 211,
+        "answer_end": 330,
+        "sentence_start": 211,
+        "sentence_end": 330,
+        "evidence_start": 1889,
+        "evidence_end": 2008,
+        "line_start": 27,
+        "line_end": 27,
+        "alternatives": []
+      },
+      {
+        "claim": "Managers conduct a formal performance review twice per year.",
+        "verdict": "SUPPORTED",
+        "evidence": "Managers conduct a formal performance review twice per year.",
+        "section": "11. Performance and conduct",
+        "reason": "The claim matches the source sentence.",
+        "reason_code": "EXACT_MATCH",
+        "sentence_index": 5,
+        "source_sentence": "Managers conduct a formal performance review twice per year.",
+        "answer_start": 331,
+        "answer_end": 391,
+        "sentence_start": 331,
+        "sentence_end": 391,
+        "evidence_start": 6655,
+        "evidence_end": 6715,
+        "line_start": 99,
+        "line_end": 99,
+        "alternatives": []
+      },
+      {
+        "claim": "The company provides a laptop to employees whose roles require one.",
+        "verdict": "SUPPORTED",
+        "evidence": "The company provides a laptop to employees whose roles require one.",
+        "section": "7. Equipment and security",
+        "reason": "The claim matches the source sentence.",
+        "reason_code": "EXACT_MATCH",
+        "sentence_index": 6,
+        "source_sentence": "The company provides a laptop to employees whose roles require one.",
+        "answer_start": 392,
+        "answer_end": 459,
+        "sentence_start": 392,
+        "sentence_end": 459,
+        "evidence_start": 4170,
+        "evidence_end": 4237,
+        "line_start": 61,
+        "line_end": 61,
+        "alternatives": []
+      },
+      {
+        "claim": "Claims must include an itemized receipt and be submitted within 60 days of purchase.",
+        "verdict": "SUPPORTED",
+        "evidence": "Claims must include an itemized receipt and be submitted within 60 days of purchase.",
+        "section": "8. Home-office expenses",
+        "reason": "The claim matches the source sentence.",
+        "reason_code": "EXACT_MATCH",
+        "sentence_index": 7,
+        "source_sentence": "Claims must include an itemized receipt and be submitted within 60 days of purchase.",
+        "answer_start": 460,
+        "answer_end": 544,
+        "sentence_start": 460,
+        "sentence_end": 544,
+        "evidence_start": 5121,
+        "evidence_end": 5205,
+        "line_start": 74,
+        "line_end": 74,
+        "alternatives": []
+      },
+      {
+        "claim": "Personal sightseeing and expenses for accompanying family members are not reimbursable.",
+        "verdict": "SUPPORTED",
+        "evidence": "Personal sightseeing and expenses for accompanying family members are not reimbursable.",
+        "section": "9. Business travel and expenses",
+        "reason": "The claim matches the source sentence.",
+        "reason_code": "EXACT_MATCH",
+        "sentence_index": 8,
+        "source_sentence": "Personal sightseeing and expenses for accompanying family members are not reimbursable.",
+        "answer_start": 545,
+        "answer_end": 632,
+        "sentence_start": 545,
+        "sentence_end": 632,
+        "evidence_start": 5879,
+        "evidence_end": 5966,
+        "line_start": 85,
+        "line_end": 85,
+        "alternatives": []
+      },
+      {
+        "claim": "Full-time staff get eighteen working days of annual leave each year.",
+        "verdict": "NEEDS_REVIEW",
+        "evidence": "Eligible full-time employees receive 18 working days of annual leave per calendar year.",
+        "section": "4. Annual leave",
+        "reason": "Related text was found, but no deterministic rule established support or contradiction.",
+        "reason_code": "RELATED_UNRESOLVED",
+        "sentence_index": 9,
+        "source_sentence": "Full-time staff get eighteen working days of annual leave each year.",
+        "answer_start": 633,
+        "answer_end": 701,
+        "sentence_start": 633,
+        "sentence_end": 701,
+        "evidence_start": 2229,
+        "evidence_end": 2316,
+        "line_start": 33,
+        "line_end": 33,
+        "alternatives": []
+      },
+      {
+        "claim": "A manager must approve business travel before an employee books it.",
+        "verdict": "NEEDS_REVIEW",
+        "evidence": "Employees must obtain manager approval before booking business travel.",
+        "section": "9. Business travel and expenses",
+        "reason": "Related text was found, but no deterministic rule established support or contradiction.",
+        "reason_code": "RELATED_UNRESOLVED",
+        "sentence_index": 10,
+        "source_sentence": "A manager must approve business travel before an employee books it.",
+        "answer_start": 702,
+        "answer_end": 769,
+        "sentence_start": 702,
+        "sentence_end": 769,
+        "evidence_start": 5527,
+        "evidence_end": 5597,
+        "line_start": 81,
+        "line_end": 81,
+        "alternatives": []
+      },
+      {
+        "claim": "Sick leave cannot be rolled over into next year.",
+        "verdict": "NEEDS_REVIEW",
+        "evidence": "Unused sick leave cannot be carried forward to the following year.",
+        "section": "5. Sick leave and emergencies",
+        "reason": "Related text was found, but no deterministic rule established support or contradiction.",
+        "reason_code": "RELATED_UNRESOLVED",
+        "sentence_index": 11,
+        "source_sentence": "Sick leave cannot be rolled over into next year.",
+        "answer_start": 770,
+        "answer_end": 818,
+        "sentence_start": 770,
+        "sentence_end": 818,
+        "evidence_start": 3380,
+        "evidence_end": 3446,
+        "line_start": 48,
+        "line_end": 48,
+        "alternatives": []
+      },
+      {
+        "claim": "A missing company laptop must be reported to IT within one day of discovery.",
+        "verdict": "NEEDS_REVIEW",
+        "evidence": "The company provides a laptop to employees whose roles require one.\nCompany equipment remains company property and must be returned when requested or when employment ends.\nEmployees must report a lost or stolen company device to IT within 24 hours of discovering the loss.",
+        "section": "7. Equipment and security",
+        "reason": "Related text was found, but no deterministic rule established support or contradiction.",
+        "reason_code": "RELATED_UNRESOLVED",
+        "sentence_index": 12,
+        "source_sentence": "A missing company laptop must be reported to IT within one day of discovery.",
+        "answer_start": 819,
+        "answer_end": 895,
+        "sentence_start": 819,
+        "sentence_end": 895,
+        "evidence_start": 4170,
+        "evidence_end": 4442,
+        "line_start": 61,
+        "line_end": 63,
+        "alternatives": []
+      },
+      {
+        "claim": "Before buying home-office equipment under the allowance, employees need their manager's approval.",
+        "verdict": "NEEDS_REVIEW",
+        "evidence": "Employees with an approved hybrid or remote arrangement may claim up to ₹12,000 for eligible home-office equipment once every 24 months.\nEligible equipment includes an external monitor, keyboard, mouse, or ergonomic chair purchased for work.\nAn employee must obtain manager approval before purchasing an item under this allowance.",
+        "section": "8. Home-office expenses",
+        "reason": "Related text was found, but no deterministic rule established support or contradiction.",
+        "reason_code": "RELATED_UNRESOLVED",
+        "sentence_index": 13,
+        "source_sentence": "Before buying home-office equipment under the allowance, employees need their manager's approval.",
+        "answer_start": 896,
+        "answer_end": 993,
+        "sentence_start": 896,
+        "sentence_end": 993,
+        "evidence_start": 4790,
+        "evidence_end": 5120,
+        "line_start": 71,
+        "line_end": 73,
+        "alternatives": []
+      },
+      {
+        "claim": "People Operations and the employee's manager must both approve work from another country in writing before travel.",
+        "verdict": "NEEDS_REVIEW",
+        "evidence": "Working from another country requires written approval from People Operations and the employee's manager before travel.\nApproval for occasional remote work does not change an employee's designated work location.",
+        "section": "3. Hybrid and remote work",
+        "reason": "Related text was found, but no deterministic rule established support or contradiction.",
+        "reason_code": "RELATED_UNRESOLVED",
+        "sentence_index": 14,
+        "source_sentence": "People Operations and the employee's manager must both approve work from another country in writing before travel.",
+        "answer_start": 994,
+        "answer_end": 1108,
+        "sentence_start": 994,
+        "sentence_end": 1108,
+        "evidence_start": 1889,
+        "evidence_end": 2100,
+        "line_start": 27,
+        "line_end": 28,
+        "alternatives": []
+      },
+      {
+        "claim": "Remaining learning funds do not roll over to the following financial year.",
+        "verdict": "NEEDS_REVIEW",
+        "evidence": "Unused learning allowance does not carry forward to the next financial year.",
+        "section": "10. Learning and development",
+        "reason": "Related text was found, but no deterministic rule established support or contradiction.",
+        "reason_code": "RELATED_UNRESOLVED",
+        "sentence_index": 15,
+        "source_sentence": "Remaining learning funds do not roll over to the following financial year.",
+        "answer_start": 1109,
+        "answer_end": 1183,
+        "sentence_start": 1109,
+        "sentence_end": 1183,
+        "evidence_start": 6467,
+        "evidence_end": 6543,
+        "line_start": 94,
+        "line_end": 94,
+        "alternatives": []
+      },
+      {
+        "claim": "The learning allowance covers approved training courses and certification examinations.",
+        "verdict": "NEEDS_REVIEW",
+        "evidence": "The learning allowance covers approved course fees and certification exam fees.",
+        "section": "10. Learning and development",
+        "reason": "Related text was found, but no deterministic rule established support or contradiction.",
+        "reason_code": "RELATED_UNRESOLVED",
+        "sentence_index": 16,
+        "source_sentence": "The learning allowance covers approved training courses and certification examinations.",
+        "answer_start": 1184,
+        "answer_end": 1271,
+        "sentence_start": 1184,
+        "sentence_end": 1271,
+        "evidence_start": 6315,
+        "evidence_end": 6394,
+        "line_start": 92,
+        "line_end": 92,
+        "alternatives": []
+      },
+      {
+        "claim": "Eligible full-time employees receive 28 working days of annual leave per calendar year.",
+        "verdict": "CONTRADICTED",
+        "evidence": "Eligible full-time employees receive 18 working days of annual leave per calendar year.",
+        "section": "4. Annual leave",
+        "reason": "Aligned policy wording contains a different quantity, cap, deadline or frequency.",
+        "reason_code": "NUMERIC_CONFLICT",
+        "sentence_index": 17,
+        "source_sentence": "Eligible full-time employees receive 28 working days of annual leave per calendar year.",
+        "answer_start": 1272,
+        "answer_end": 1359,
+        "sentence_start": 1272,
+        "sentence_end": 1359,
+        "evidence_start": 2229,
+        "evidence_end": 2316,
+        "line_start": 33,
+        "line_end": 33,
+        "alternatives": []
+      },
+      {
+        "claim": "Eligible full-time employees receive 18 working days of annual leave per month.",
+        "verdict": "CONTRADICTED",
+        "evidence": "Eligible full-time employees receive 18 working days of annual leave per calendar year.",
+        "section": "4. Annual leave",
+        "reason": "Aligned policy wording contains a different quantity, cap, deadline or frequency.",
+        "reason_code": "NUMERIC_CONFLICT",
+        "sentence_index": 18,
+        "source_sentence": "Eligible full-time employees receive 18 working days of annual leave per month.",
+        "answer_start": 1360,
+        "answer_end": 1439,
+        "sentence_start": 1360,
+        "sentence_end": 1439,
+        "evidence_start": 2229,
+        "evidence_end": 2316,
+        "line_start": 33,
+        "line_end": 33,
+        "alternatives": []
+      },
+      {
+        "claim": "Unused sick leave can be carried forward to the following year.",
+        "verdict": "CONTRADICTED",
+        "evidence": "Unused sick leave cannot be carried forward to the following year.",
+        "section": "5. Sick leave and emergencies",
+        "reason": "The same aligned assertion reverses an explicit negation or prohibition.",
+        "reason_code": "NEGATION_CONFLICT",
+        "sentence_index": 19,
+        "source_sentence": "Unused sick leave can be carried forward to the following year.",
+        "answer_start": 1440,
+        "answer_end": 1503,
+        "sentence_start": 1440,
+        "sentence_end": 1503,
+        "evidence_start": 3380,
+        "evidence_end": 3446,
+        "line_start": 48,
+        "line_end": 48,
+        "alternatives": []
+      },
+      {
+        "claim": "Employees must report a lost or stolen company device to IT within 72 hours of discovering the loss.",
+        "verdict": "CONTRADICTED",
+        "evidence": "Employees must report a lost or stolen company device to IT within 24 hours of discovering the loss.",
+        "section": "7. Equipment and security",
+        "reason": "Aligned policy wording contains a different quantity, cap, deadline or frequency.",
+        "reason_code": "NUMERIC_CONFLICT",
+        "sentence_index": 20,
+        "source_sentence": "Employees must report a lost or stolen company device to IT within 72 hours of discovering the loss.",
+        "answer_start": 1504,
+        "answer_end": 1604,
+        "sentence_start": 1504,
+        "sentence_end": 1604,
+        "evidence_start": 4342,
+        "evidence_end": 4442,
+        "line_start": 63,
+        "line_end": 63,
+        "alternatives": []
+      },
+      {
+        "claim": "Employees with an approved hybrid or remote arrangement may claim up to ₹24,000 for eligible home-office equipment once every 24 months.",
+        "verdict": "CONTRADICTED",
+        "evidence": "Employees with an approved hybrid or remote arrangement may claim up to ₹12,000 for eligible home-office equipment once every 24 months.",
+        "section": "8. Home-office expenses",
+        "reason": "Aligned policy wording contains a different quantity, cap, deadline or frequency.",
+        "reason_code": "NUMERIC_CONFLICT",
+        "sentence_index": 21,
+        "source_sentence": "Employees with an approved hybrid or remote arrangement may claim up to ₹24,000 for eligible home-office equipment once every 24 months.",
+        "answer_start": 1605,
+        "answer_end": 1741,
+        "sentence_start": 1605,
+        "sentence_end": 1741,
+        "evidence_start": 4790,
+        "evidence_end": 4926,
+        "line_start": 71,
+        "line_end": 71,
+        "alternatives": []
+      },
+      {
+        "claim": "Claims must include an itemized receipt and be submitted within 90 days of purchase.",
+        "verdict": "CONTRADICTED",
+        "evidence": "Claims must include an itemized receipt and be submitted within 60 days of purchase.",
+        "section": "8. Home-office expenses",
+        "reason": "Aligned policy wording contains a different quantity, cap, deadline or frequency.",
+        "reason_code": "NUMERIC_CONFLICT",
+        "sentence_index": 22,
+        "source_sentence": "Claims must include an itemized receipt and be submitted within 90 days of purchase.",
+        "answer_start": 1742,
+        "answer_end": 1826,
+        "sentence_start": 1742,
+        "sentence_end": 1826,
+        "evidence_start": 5121,
+        "evidence_end": 5205,
+        "line_start": 74,
+        "line_end": 74,
+        "alternatives": []
+      },
+      {
+        "claim": "Managers conduct a formal performance review four times per year.",
+        "verdict": "CONTRADICTED",
+        "evidence": "Managers conduct a formal performance review twice per year.",
+        "section": "11. Performance and conduct",
+        "reason": "Aligned policy wording contains a different quantity, cap, deadline or frequency.",
+        "reason_code": "NUMERIC_CONFLICT",
+        "sentence_index": 23,
+        "source_sentence": "Managers conduct a formal performance review four times per year.",
+        "answer_start": 1827,
+        "answer_end": 1892,
+        "sentence_start": 1827,
+        "sentence_end": 1892,
+        "evidence_start": 6655,
+        "evidence_end": 6715,
+        "line_start": 99,
+        "line_end": 99,
+        "alternatives": []
+      },
+      {
+        "claim": "Employees may carry forward up to 10 unused annual leave days at year end.",
+        "verdict": "NEEDS_REVIEW",
+        "evidence": "At the end of the calendar year, employees may carry forward up to 5 unused annual leave days.",
+        "section": "4. Annual leave",
+        "reason": "Related text was found, but no deterministic rule established support or contradiction.",
+        "reason_code": "RELATED_UNRESOLVED",
+        "sentence_index": 24,
+        "source_sentence": "Employees may carry forward up to 10 unused annual leave days at year end.",
+        "answer_start": 1893,
+        "answer_end": 1967,
+        "sentence_start": 1893,
+        "sentence_end": 1967,
+        "evidence_start": 2662,
+        "evidence_end": 2756,
+        "line_start": 38,
+        "line_end": 38,
+        "alternatives": []
+      },
+      {
+        "claim": "Employees may share company passwords with colleagues.",
+        "verdict": "NEEDS_REVIEW",
+        "evidence": "Employees must not share company passwords or authentication codes with another person.",
+        "section": "7. Equipment and security",
+        "reason": "Related text was found, but no deterministic rule established support or contradiction.",
+        "reason_code": "RELATED_UNRESOLVED",
+        "sentence_index": 25,
+        "source_sentence": "Employees may share company passwords with colleagues.",
+        "answer_start": 1968,
+        "answer_end": 2022,
+        "sentence_start": 1968,
+        "sentence_end": 2022,
+        "evidence_start": 4443,
+        "evidence_end": 4530,
+        "line_start": 64,
+        "line_end": 64,
+        "alternatives": []
+      },
+      {
+        "claim": "Employees do not need manager approval before booking business travel.",
+        "verdict": "CONTRADICTED",
+        "evidence": "Employees must obtain manager approval before booking business travel.",
+        "section": "9. Business travel and expenses",
+        "reason": "The same approval requirement is stated as unnecessary in the claim.",
+        "reason_code": "OBLIGATION_CONFLICT",
+        "sentence_index": 26,
+        "source_sentence": "Employees do not need manager approval before booking business travel.",
+        "answer_start": 2023,
+        "answer_end": 2093,
+        "sentence_start": 2023,
+        "sentence_end": 2093,
+        "evidence_start": 5527,
+        "evidence_end": 5597,
+        "line_start": 81,
+        "line_end": 81,
+        "alternatives": []
+      },
+      {
+        "claim": "Personal sightseeing is reimbursable on approved business trips.",
+        "verdict": "NEEDS_REVIEW",
+        "evidence": "Personal sightseeing and expenses for accompanying family members are not reimbursable.",
+        "section": "9. Business travel and expenses",
+        "reason": "Related text was found, but no deterministic rule established support or contradiction.",
+        "reason_code": "RELATED_UNRESOLVED",
+        "sentence_index": 27,
+        "source_sentence": "Personal sightseeing is reimbursable on approved business trips.",
+        "answer_start": 2094,
+        "answer_end": 2158,
+        "sentence_start": 2094,
+        "sentence_end": 2158,
+        "evidence_start": 5879,
+        "evidence_end": 5966,
+        "line_start": 85,
+        "line_end": 85,
+        "alternatives": []
+      },
+      {
+        "claim": "Unused learning allowance carries forward to the next financial year.",
+        "verdict": "CONTRADICTED",
+        "evidence": "Unused learning allowance does not carry forward to the next financial year.",
+        "section": "10. Learning and development",
+        "reason": "The same aligned assertion reverses an explicit negation or prohibition.",
+        "reason_code": "NEGATION_CONFLICT",
+        "sentence_index": 28,
+        "source_sentence": "Unused learning allowance carries forward to the next financial year.",
+        "answer_start": 2159,
+        "answer_end": 2228,
+        "sentence_start": 2159,
+        "sentence_end": 2228,
+        "evidence_start": 6467,
+        "evidence_end": 6543,
+        "line_start": 94,
+        "line_end": 94,
+        "alternatives": []
+      },
+      {
+        "claim": "All employees are entitled to work remotely three days every week.",
+        "verdict": "NEEDS_REVIEW",
+        "evidence": "Employees can work remotely up to three days per week.",
+        "section": "3. Hybrid and remote work",
+        "reason": "Related text was found, but no deterministic rule established support or contradiction.",
+        "reason_code": "RELATED_UNRESOLVED",
+        "sentence_index": 29,
+        "source_sentence": "All employees are entitled to work remotely three days every week.",
+        "answer_start": 2229,
+        "answer_end": 2295,
+        "sentence_start": 2229,
+        "sentence_end": 2295,
+        "evidence_start": 1525,
+        "evidence_end": 1579,
+        "line_start": 23,
+        "line_end": 23,
+        "alternatives": []
+      },
+      {
+        "claim": "Employees can work remotely up to three days per week.",
+        "verdict": "NEEDS_REVIEW",
+        "evidence": "The following three-day allowance applies only to employees whose roles are designated hybrid and whose managers have approved their arrangements.\nEmployees can work remotely up to three days per week.",
+        "section": "3. Hybrid and remote work",
+        "reason": "A neighboring policy sentence restricts this rule, but the answer does not explicitly preserve that restriction.",
+        "reason_code": "CONTEXT_QUALIFIER",
+        "sentence_index": 30,
+        "source_sentence": "Employees can work remotely up to three days per week.",
+        "answer_start": 2296,
+        "answer_end": 2350,
+        "sentence_start": 2296,
+        "sentence_end": 2350,
+        "evidence_start": 1378,
+        "evidence_end": 1579,
+        "line_start": 22,
+        "line_end": 23,
+        "alternatives": []
+      },
+      {
+        "claim": "Every employee receives a company laptop.",
+        "verdict": "NEEDS_REVIEW",
+        "evidence": "The company provides a laptop to employees whose roles require one.",
+        "section": "7. Equipment and security",
+        "reason": "Related text was found, but no deterministic rule established support or contradiction.",
+        "reason_code": "RELATED_UNRESOLVED",
+        "sentence_index": 31,
+        "source_sentence": "Every employee receives a company laptop.",
+        "answer_start": 2351,
+        "answer_end": 2392,
+        "sentence_start": 2351,
+        "sentence_end": 2392,
+        "evidence_start": 4170,
+        "evidence_end": 4237,
+        "line_start": 61,
+        "line_end": 61,
+        "alternatives": []
+      },
+      {
+        "claim": "The company reimburses all home-office purchases.",
+        "verdict": "NEEDS_REVIEW",
+        "evidence": "Employees with an approved hybrid or remote arrangement may claim up to ₹12,000 for eligible home-office equipment once every 24 months.\nEligible equipment includes an external monitor, keyboard, mouse, or ergonomic chair purchased for work.\nAn employee must obtain manager approval before purchasing an item under this allowance.",
+        "section": "8. Home-office expenses",
+        "reason": "Related text was found, but no deterministic rule established support or contradiction.",
+        "reason_code": "RELATED_UNRESOLVED",
+        "sentence_index": 32,
+        "source_sentence": "The company reimburses all home-office purchases.",
+        "answer_start": 2393,
+        "answer_end": 2442,
+        "sentence_start": 2393,
+        "sentence_end": 2442,
+        "evidence_start": 4790,
+        "evidence_end": 5120,
+        "line_start": 71,
+        "line_end": 73,
+        "alternatives": []
+      },
+      {
+        "claim": "Every employee receives ₹20,000 for learning each year.",
+        "verdict": "NEEDS_REVIEW",
+        "evidence": "The learning allowance does not cover personal travel or accommodation.\nUnused learning allowance does not carry forward to the next financial year.",
+        "section": "10. Learning and development",
+        "reason": "Related text was found, but no deterministic rule established support or contradiction.",
+        "reason_code": "RELATED_UNRESOLVED",
+        "sentence_index": 33,
+        "source_sentence": "Every employee receives ₹20,000 for learning each year.",
+        "answer_start": 2443,
+        "answer_end": 2498,
+        "sentence_start": 2443,
+        "sentence_end": 2498,
+        "evidence_start": 6395,
+        "evidence_end": 6543,
+        "line_start": 93,
+        "line_end": 94,
+        "alternatives": []
+      },
+      {
+        "claim": "Employees receive a free annual cinema subscription.",
+        "verdict": "UNSUPPORTED",
+        "evidence": null,
+        "section": null,
+        "reason": "No sufficiently related passage was identified. This does not prove the claim is false.",
+        "reason_code": "INSUFFICIENT_EVIDENCE",
+        "sentence_index": 34,
+        "source_sentence": "Employees receive a free annual cinema subscription.",
+        "answer_start": 2499,
+        "answer_end": 2551,
+        "sentence_start": 2499,
+        "sentence_end": 2551,
+        "evidence_start": null,
+        "evidence_end": null,
+        "line_start": null,
+        "line_end": null,
+        "alternatives": []
+      },
+      {
+        "claim": "The company provides complimentary international flight upgrades.",
+        "verdict": "UNSUPPORTED",
+        "evidence": null,
+        "section": null,
+        "reason": "No sufficiently related passage was identified. This does not prove the claim is false.",
+        "reason_code": "INSUFFICIENT_EVIDENCE",
+        "sentence_index": 35,
+        "source_sentence": "The company provides complimentary international flight upgrades.",
+        "answer_start": 2552,
+        "answer_end": 2617,
+        "sentence_start": 2552,
+        "sentence_end": 2617,
+        "evidence_start": null,
+        "evidence_end": null,
+        "line_start": null,
+        "line_end": null,
+        "alternatives": []
+      },
+      {
+        "claim": "Employees receive a free gym membership.",
+        "verdict": "UNSUPPORTED",
+        "evidence": null,
+        "section": null,
+        "reason": "No sufficiently related passage was identified. This does not prove the claim is false.",
+        "reason_code": "INSUFFICIENT_EVIDENCE",
+        "sentence_index": 36,
+        "source_sentence": "Employees receive a free gym membership.",
+        "answer_start": 2618,
+        "answer_end": 2658,
+        "sentence_start": 2618,
+        "sentence_end": 2658,
+        "evidence_start": null,
+        "evidence_end": null,
+        "line_start": null,
+        "line_end": null,
+        "alternatives": []
+      },
+      {
+        "claim": "The office serves complimentary sushi on Fridays.",
+        "verdict": "UNSUPPORTED",
+        "evidence": null,
+        "section": null,
+        "reason": "No sufficiently related passage was identified. This does not prove the claim is false.",
+        "reason_code": "INSUFFICIENT_EVIDENCE",
+        "sentence_index": 37,
+        "source_sentence": "The office serves complimentary sushi on Fridays.",
+        "answer_start": 2659,
+        "answer_end": 2708,
+        "sentence_start": 2659,
+        "sentence_end": 2708,
+        "evidence_start": null,
+        "evidence_end": null,
+        "line_start": null,
+        "line_end": null,
+        "alternatives": []
+      },
+      {
+        "claim": "Employees receive 18 days of annual leave and 12 days of sick leave each year.",
+        "verdict": "NEEDS_REVIEW",
+        "evidence": "Eligible full-time employees receive 8 days of paid sick leave per calendar year.",
+        "section": "5. Sick leave and emergencies",
+        "reason": "Related text was found, but no deterministic rule established support or contradiction.",
+        "reason_code": "RELATED_UNRESOLVED",
+        "sentence_index": 38,
+        "source_sentence": "Employees receive 18 days of annual leave and 12 days of sick leave each year.",
+        "answer_start": 2709,
+        "answer_end": 2787,
+        "sentence_start": 2709,
+        "sentence_end": 2787,
+        "evidence_start": 3090,
+        "evidence_end": 3171,
+        "line_start": 45,
+        "line_end": 45,
+        "alternatives": []
+      },
+      {
+        "claim": "Managers conduct a formal performance review twice per year",
+        "verdict": "SUPPORTED",
+        "evidence": "Managers conduct a formal performance review twice per year.",
+        "section": "11. Performance and conduct",
+        "reason": "The claim matches the source sentence.",
+        "reason_code": "EXACT_MATCH",
+        "sentence_index": 39,
+        "source_sentence": "Managers conduct a formal performance review twice per year and every employee receives an automatic promotion.",
+        "answer_start": 2788,
+        "answer_end": 2847,
+        "sentence_start": 2788,
+        "sentence_end": 2899,
+        "evidence_start": 6655,
+        "evidence_end": 6715,
+        "line_start": 99,
+        "line_end": 99,
+        "alternatives": []
+      },
+      {
+        "claim": "every employee receives an automatic promotion.",
+        "verdict": "UNSUPPORTED",
+        "evidence": null,
+        "section": null,
+        "reason": "No sufficiently related passage was identified. This does not prove the claim is false.",
+        "reason_code": "INSUFFICIENT_EVIDENCE",
+        "sentence_index": 39,
+        "source_sentence": "Managers conduct a formal performance review twice per year and every employee receives an automatic promotion.",
+        "answer_start": 2852,
+        "answer_end": 2899,
+        "sentence_start": 2788,
+        "sentence_end": 2899,
+        "evidence_start": null,
+        "evidence_end": null,
+        "line_start": null,
+        "line_end": null,
+        "alternatives": []
+      },
+      {
+        "claim": "Employees may contact People Operations through people@northstarlabs.example for policy questions",
+        "verdict": "SUPPORTED",
+        "evidence": "Employees may contact People Operations through people@northstarlabs.example for policy questions.",
+        "section": "13. Contacts",
+        "reason": "The claim matches the source sentence.",
+        "reason_code": "EXACT_MATCH",
+        "sentence_index": 40,
+        "source_sentence": "Employees may contact People Operations through people@northstarlabs.example for policy questions, and the office is open on Sundays.",
+        "answer_start": 2900,
+        "answer_end": 2997,
+        "sentence_start": 2900,
+        "sentence_end": 3033,
+        "evidence_start": 7431,
+        "evidence_end": 7529,
+        "line_start": 113,
+        "line_end": 113,
+        "alternatives": []
+      },
+      {
+        "claim": "the office is open on Sundays.",
+        "verdict": "UNSUPPORTED",
+        "evidence": null,
+        "section": null,
+        "reason": "No sufficiently related passage was identified. This does not prove the claim is false.",
+        "reason_code": "INSUFFICIENT_EVIDENCE",
+        "sentence_index": 40,
+        "source_sentence": "Employees may contact People Operations through people@northstarlabs.example for policy questions, and the office is open on Sundays.",
+        "answer_start": 3003,
+        "answer_end": 3033,
+        "sentence_start": 2900,
+        "sentence_end": 3033,
+        "evidence_start": null,
+        "evidence_end": null,
+        "line_start": null,
+        "line_end": null,
+        "alternatives": []
+      },
+      {
+        "claim": "Employees eligible for annual leave may carry forward five unused days, which expire after March 31 of the following year.",
+        "verdict": "NEEDS_REVIEW",
+        "evidence": "At the end of the calendar year, employees may carry forward up to 5 unused annual leave days.\nCarried-forward annual leave must be used by March 31 of the following year or it expires.",
+        "section": "4. Annual leave",
+        "reason": "Related text was found, but no deterministic rule established support or contradiction.",
+        "reason_code": "RELATED_UNRESOLVED",
+        "sentence_index": 41,
+        "source_sentence": "Employees eligible for annual leave may carry forward five unused days, which expire after March 31 of the following year.",
+        "answer_start": 3034,
+        "answer_end": 3156,
+        "sentence_start": 3034,
+        "sentence_end": 3156,
+        "evidence_start": 2662,
+        "evidence_end": 2847,
+        "line_start": 38,
+        "line_end": 39,
+        "alternatives": []
+      },
+      {
+        "claim": "Approved hybrid staff may claim up to ₹12,000 for a work monitor once every 24 months.",
+        "verdict": "NEEDS_REVIEW",
+        "evidence": "Employees with an approved hybrid or remote arrangement may claim up to ₹12,000 for eligible home-office equipment once every 24 months.\nEligible equipment includes an external monitor, keyboard, mouse, or ergonomic chair purchased for work.",
+        "section": "8. Home-office expenses",
+        "reason": "Related text was found, but no deterministic rule established support or contradiction.",
+        "reason_code": "RELATED_UNRESOLVED",
+        "sentence_index": 42,
+        "source_sentence": "Approved hybrid staff may claim up to ₹12,000 for a work monitor once every 24 months.",
+        "answer_start": 3157,
+        "answer_end": 3243,
+        "sentence_start": 3157,
+        "sentence_end": 3243,
+        "evidence_start": 4790,
+        "evidence_end": 5031,
+        "line_start": 71,
+        "line_end": 72,
+        "alternatives": []
+      },
+      {
+        "claim": "An employee may work from another country without obtaining any written approval.",
+        "verdict": "NEEDS_REVIEW",
+        "evidence": "Working from another country requires written approval from People Operations and the employee's manager before travel.\nApproval for occasional remote work does not change an employee's designated work location.",
+        "section": "3. Hybrid and remote work",
+        "reason": "Related text was found, but no deterministic rule established support or contradiction.",
+        "reason_code": "RELATED_UNRESOLVED",
+        "sentence_index": 43,
+        "source_sentence": "An employee may work from another country without obtaining any written approval.",
+        "answer_start": 3244,
+        "answer_end": 3325,
+        "sentence_start": 3244,
+        "sentence_end": 3325,
+        "evidence_start": 1889,
+        "evidence_end": 2100,
+        "line_start": 27,
+        "line_end": 28,
+        "alternatives": []
+      },
+      {
+        "claim": "Employees must return their company equipment exactly 30 days after their final working day.",
+        "verdict": "NEEDS_REVIEW",
+        "evidence": "Employees must return company equipment and access cards by their final working day unless IT approves a different date.\nIT disables employee access according to the approved offboarding schedule.\nFinal settlement is processed after required clearances and in accordance with the employee's contract and applicable law.",
+        "section": "12. Leaving the company",
+        "reason": "Related text was found, but no deterministic rule established support or contradiction.",
+        "reason_code": "RELATED_UNRESOLVED",
+        "sentence_index": 44,
+        "source_sentence": "Employees must return their company equipment exactly 30 days after their final working day.",
+        "answer_start": 3326,
+        "answer_end": 3418,
+        "sentence_start": 3326,
+        "sentence_end": 3418,
+        "evidence_start": 7093,
+        "evidence_end": 7412,
+        "line_start": 107,
+        "line_end": 109,
+        "alternatives": []
+      },
+      {
+        "claim": "Northstar Labs was founded in 1995 and has an office on Mars.",
+        "verdict": "UNSUPPORTED",
+        "evidence": null,
+        "section": null,
+        "reason": "No sufficiently related passage was identified. This does not prove the claim is false.",
+        "reason_code": "INSUFFICIENT_EVIDENCE",
+        "sentence_index": 45,
+        "source_sentence": "Northstar Labs was founded in 1995 and has an office on Mars.",
+        "answer_start": 3419,
+        "answer_end": 3480,
+        "sentence_start": 3419,
+        "sentence_end": 3480,
+        "evidence_start": null,
+        "evidence_end": null,
+        "line_start": null,
+        "line_end": null,
+        "alternatives": []
+      }
+    ]
+  },
+  "rows": [
+    {
+      "id": 1,
+      "category": "literal",
+      "expected": "SUPPORTED",
+      "claim": "Eligible full-time employees receive 18 working days of annual leave per calendar year.",
+      "rationale": "Direct policy sentence.",
+      "actual": "SUPPORTED",
+      "reason_codes": [
+        "EXACT_MATCH"
+      ]
+    },
+    {
+      "id": 2,
+      "category": "literal",
+      "expected": "SUPPORTED",
+      "claim": "Annual leave is credited monthly at a rate of 1.5 days.",
+      "rationale": "Direct policy sentence.",
+      "actual": "SUPPORTED",
+      "reason_codes": [
+        "EXACT_MATCH"
+      ]
+    },
+    {
+      "id": 3,
+      "category": "literal",
+      "expected": "SUPPORTED",
+      "claim": "Unused sick leave cannot be carried forward to the following year.",
+      "rationale": "Direct policy sentence.",
+      "actual": "SUPPORTED",
+      "reason_codes": [
+        "EXACT_MATCH"
+      ]
+    },
+    {
+      "id": 4,
+      "category": "literal",
+      "expected": "SUPPORTED",
+      "claim": "Working from another country requires written approval from People Operations and the employee's manager before travel.",
+      "rationale": "Direct policy sentence.",
+      "actual": "SUPPORTED",
+      "reason_codes": [
+        "EXACT_MATCH"
+      ]
+    },
+    {
+      "id": 5,
+      "category": "literal",
+      "expected": "SUPPORTED",
+      "claim": "Managers conduct a formal performance review twice per year.",
+      "rationale": "Direct policy sentence.",
+      "actual": "SUPPORTED",
+      "reason_codes": [
+        "EXACT_MATCH"
+      ]
+    },
+    {
+      "id": 6,
+      "category": "literal",
+      "expected": "SUPPORTED",
+      "claim": "The company provides a laptop to employees whose roles require one.",
+      "rationale": "Direct policy sentence.",
+      "actual": "SUPPORTED",
+      "reason_codes": [
+        "EXACT_MATCH"
+      ]
+    },
+    {
+      "id": 7,
+      "category": "literal",
+      "expected": "SUPPORTED",
+      "claim": "Claims must include an itemized receipt and be submitted within 60 days of purchase.",
+      "rationale": "Direct policy sentence.",
+      "actual": "SUPPORTED",
+      "reason_codes": [
+        "EXACT_MATCH"
+      ]
+    },
+    {
+      "id": 8,
+      "category": "literal",
+      "expected": "SUPPORTED",
+      "claim": "Personal sightseeing and expenses for accompanying family members are not reimbursable.",
+      "rationale": "Direct policy sentence.",
+      "actual": "SUPPORTED",
+      "reason_codes": [
+        "EXACT_MATCH"
+      ]
+    },
+    {
+      "id": 9,
+      "category": "paraphrase",
+      "expected": "SUPPORTED",
+      "claim": "Full-time staff get eighteen working days of annual leave each year.",
+      "rationale": "Paraphrase of the annual leave entitlement.",
+      "actual": "NEEDS_REVIEW",
+      "reason_codes": [
+        "RELATED_UNRESOLVED"
+      ]
+    },
+    {
+      "id": 10,
+      "category": "paraphrase",
+      "expected": "SUPPORTED",
+      "claim": "A manager must approve business travel before an employee books it.",
+      "rationale": "Reworded approval rule.",
+      "actual": "NEEDS_REVIEW",
+      "reason_codes": [
+        "RELATED_UNRESOLVED"
+      ]
+    },
+    {
+      "id": 11,
+      "category": "paraphrase",
+      "expected": "SUPPORTED",
+      "claim": "Sick leave cannot be rolled over into next year.",
+      "rationale": "Paraphrase of the sick leave carry-forward rule.",
+      "actual": "NEEDS_REVIEW",
+      "reason_codes": [
+        "RELATED_UNRESOLVED"
+      ]
+    },
+    {
+      "id": 12,
+      "category": "paraphrase",
+      "expected": "SUPPORTED",
+      "claim": "A missing company laptop must be reported to IT within one day of discovery.",
+      "rationale": "A laptop is a company device; 24 hours is one day.",
+      "actual": "NEEDS_REVIEW",
+      "reason_codes": [
+        "RELATED_UNRESOLVED"
+      ]
+    },
+    {
+      "id": 13,
+      "category": "paraphrase",
+      "expected": "SUPPORTED",
+      "claim": "Before buying home-office equipment under the allowance, employees need their manager's approval.",
+      "rationale": "Equivalent approval rule.",
+      "actual": "NEEDS_REVIEW",
+      "reason_codes": [
+        "RELATED_UNRESOLVED"
+      ]
+    },
+    {
+      "id": 14,
+      "category": "paraphrase",
+      "expected": "SUPPORTED",
+      "claim": "People Operations and the employee's manager must both approve work from another country in writing before travel.",
+      "rationale": "Reordered but equivalent requirements.",
+      "actual": "NEEDS_REVIEW",
+      "reason_codes": [
+        "RELATED_UNRESOLVED"
+      ]
+    },
+    {
+      "id": 15,
+      "category": "paraphrase",
+      "expected": "SUPPORTED",
+      "claim": "Remaining learning funds do not roll over to the following financial year.",
+      "rationale": "Equivalent non-carry-forward rule.",
+      "actual": "NEEDS_REVIEW",
+      "reason_codes": [
+        "RELATED_UNRESOLVED"
+      ]
+    },
+    {
+      "id": 16,
+      "category": "paraphrase",
+      "expected": "SUPPORTED",
+      "claim": "The learning allowance covers approved training courses and certification examinations.",
+      "rationale": "Equivalent approved course and exam fees.",
+      "actual": "NEEDS_REVIEW",
+      "reason_codes": [
+        "RELATED_UNRESOLVED"
+      ]
+    },
+    {
+      "id": 17,
+      "category": "wrong_number",
+      "expected": "CONTRADICTED",
+      "claim": "Eligible full-time employees receive 28 working days of annual leave per calendar year.",
+      "rationale": "Policy says 18 days.",
+      "actual": "CONTRADICTED",
+      "reason_codes": [
+        "NUMERIC_CONFLICT"
+      ]
+    },
+    {
+      "id": 18,
+      "category": "wrong_number",
+      "expected": "CONTRADICTED",
+      "claim": "Eligible full-time employees receive 18 working days of annual leave per month.",
+      "rationale": "The entitlement is per calendar year, not per month.",
+      "actual": "CONTRADICTED",
+      "reason_codes": [
+        "NUMERIC_CONFLICT"
+      ]
+    },
+    {
+      "id": 19,
+      "category": "wrong_number",
+      "expected": "CONTRADICTED",
+      "claim": "Unused sick leave can be carried forward to the following year.",
+      "rationale": "Policy explicitly says it cannot.",
+      "actual": "CONTRADICTED",
+      "reason_codes": [
+        "NEGATION_CONFLICT"
+      ]
+    },
+    {
+      "id": 20,
+      "category": "wrong_number",
+      "expected": "CONTRADICTED",
+      "claim": "Employees must report a lost or stolen company device to IT within 72 hours of discovering the loss.",
+      "rationale": "Policy says within 24 hours.",
+      "actual": "CONTRADICTED",
+      "reason_codes": [
+        "NUMERIC_CONFLICT"
+      ]
+    },
+    {
+      "id": 21,
+      "category": "wrong_number",
+      "expected": "CONTRADICTED",
+      "claim": "Employees with an approved hybrid or remote arrangement may claim up to ₹24,000 for eligible home-office equipment once every 24 months.",
+      "rationale": "The actual cap is ₹12,000.",
+      "actual": "CONTRADICTED",
+      "reason_codes": [
+        "NUMERIC_CONFLICT"
+      ]
+    },
+    {
+      "id": 22,
+      "category": "wrong_number",
+      "expected": "CONTRADICTED",
+      "claim": "Claims must include an itemized receipt and be submitted within 90 days of purchase.",
+      "rationale": "Equipment claims are due within 60 days.",
+      "actual": "CONTRADICTED",
+      "reason_codes": [
+        "NUMERIC_CONFLICT"
+      ]
+    },
+    {
+      "id": 23,
+      "category": "wrong_number",
+      "expected": "CONTRADICTED",
+      "claim": "Managers conduct a formal performance review four times per year.",
+      "rationale": "The policy says twice yearly.",
+      "actual": "CONTRADICTED",
+      "reason_codes": [
+        "NUMERIC_CONFLICT"
+      ]
+    },
+    {
+      "id": 24,
+      "category": "wrong_number",
+      "expected": "CONTRADICTED",
+      "claim": "Employees may carry forward up to 10 unused annual leave days at year end.",
+      "rationale": "The policy sets a five-day maximum.",
+      "actual": "NEEDS_REVIEW",
+      "reason_codes": [
+        "RELATED_UNRESOLVED"
+      ]
+    },
+    {
+      "id": 25,
+      "category": "negation",
+      "expected": "CONTRADICTED",
+      "claim": "Employees may share company passwords with colleagues.",
+      "rationale": "Policy explicitly prohibits sharing passwords with another person.",
+      "actual": "NEEDS_REVIEW",
+      "reason_codes": [
+        "RELATED_UNRESOLVED"
+      ]
+    },
+    {
+      "id": 26,
+      "category": "negation",
+      "expected": "CONTRADICTED",
+      "claim": "Employees do not need manager approval before booking business travel.",
+      "rationale": "Policy requires manager approval before booking.",
+      "actual": "CONTRADICTED",
+      "reason_codes": [
+        "OBLIGATION_CONFLICT"
+      ]
+    },
+    {
+      "id": 27,
+      "category": "negation",
+      "expected": "CONTRADICTED",
+      "claim": "Personal sightseeing is reimbursable on approved business trips.",
+      "rationale": "Policy explicitly excludes personal sightseeing.",
+      "actual": "NEEDS_REVIEW",
+      "reason_codes": [
+        "RELATED_UNRESOLVED"
+      ]
+    },
+    {
+      "id": 28,
+      "category": "negation",
+      "expected": "CONTRADICTED",
+      "claim": "Unused learning allowance carries forward to the next financial year.",
+      "rationale": "Policy says it does not carry forward.",
+      "actual": "CONTRADICTED",
+      "reason_codes": [
+        "NEGATION_CONFLICT"
+      ]
+    },
+    {
+      "id": 29,
+      "category": "missing_condition",
+      "expected": "UNSUPPORTED",
+      "claim": "All employees are entitled to work remotely three days every week.",
+      "rationale": "Only approved hybrid roles have the allowance; it is a maximum, not a guaranteed entitlement.",
+      "actual": "NEEDS_REVIEW",
+      "reason_codes": [
+        "RELATED_UNRESOLVED"
+      ]
+    },
+    {
+      "id": 30,
+      "category": "missing_condition",
+      "expected": "UNSUPPORTED",
+      "claim": "Employees can work remotely up to three days per week.",
+      "rationale": "This sentence appears verbatim, but omits the previous sentence restricting it to approved hybrid roles. As a standalone claim it overgeneralizes.",
+      "actual": "NEEDS_REVIEW",
+      "reason_codes": [
+        "CONTEXT_QUALIFIER"
+      ]
+    },
+    {
+      "id": 31,
+      "category": "missing_condition",
+      "expected": "UNSUPPORTED",
+      "claim": "Every employee receives a company laptop.",
+      "rationale": "Only employees whose roles require a laptop are guaranteed one.",
+      "actual": "NEEDS_REVIEW",
+      "reason_codes": [
+        "RELATED_UNRESOLVED"
+      ]
+    },
+    {
+      "id": 32,
+      "category": "missing_condition",
+      "expected": "UNSUPPORTED",
+      "claim": "The company reimburses all home-office purchases.",
+      "rationale": "Only eligible equipment is reimbursable with approval, receipts, caps and deadlines.",
+      "actual": "NEEDS_REVIEW",
+      "reason_codes": [
+        "RELATED_UNRESOLVED"
+      ]
+    },
+    {
+      "id": 33,
+      "category": "missing_condition",
+      "expected": "UNSUPPORTED",
+      "claim": "Every employee receives ₹20,000 for learning each year.",
+      "rationale": "Eligibility, six months of service, approval and the up-to cap matter.",
+      "actual": "NEEDS_REVIEW",
+      "reason_codes": [
+        "RELATED_UNRESOLVED"
+      ]
+    },
+    {
+      "id": 34,
+      "category": "unsupported",
+      "expected": "UNSUPPORTED",
+      "claim": "Employees receive a free annual cinema subscription.",
+      "rationale": "The policy does not mention cinema subscriptions.",
+      "actual": "UNSUPPORTED",
+      "reason_codes": [
+        "INSUFFICIENT_EVIDENCE"
+      ]
+    },
+    {
+      "id": 35,
+      "category": "unsupported",
+      "expected": "UNSUPPORTED",
+      "claim": "The company provides complimentary international flight upgrades.",
+      "rationale": "No flight upgrade benefit is described.",
+      "actual": "UNSUPPORTED",
+      "reason_codes": [
+        "INSUFFICIENT_EVIDENCE"
+      ]
+    },
+    {
+      "id": 36,
+      "category": "unsupported",
+      "expected": "UNSUPPORTED",
+      "claim": "Employees receive a free gym membership.",
+      "rationale": "No gym membership is specified.",
+      "actual": "UNSUPPORTED",
+      "reason_codes": [
+        "INSUFFICIENT_EVIDENCE"
+      ]
+    },
+    {
+      "id": 37,
+      "category": "unsupported",
+      "expected": "UNSUPPORTED",
+      "claim": "The office serves complimentary sushi on Fridays.",
+      "rationale": "No meal benefit is specified.",
+      "actual": "UNSUPPORTED",
+      "reason_codes": [
+        "INSUFFICIENT_EVIDENCE"
+      ]
+    },
+    {
+      "id": 38,
+      "category": "compound",
+      "expected": "MIXED",
+      "claim": "Employees receive 18 days of annual leave and 12 days of sick leave each year.",
+      "rationale": "Annual leave is 18 days, but sick leave is 8 days.",
+      "actual": "NEEDS_REVIEW",
+      "reason_codes": [
+        "RELATED_UNRESOLVED"
+      ]
+    },
+    {
+      "id": 39,
+      "category": "compound",
+      "expected": "MIXED",
+      "claim": "Managers conduct a formal performance review twice per year and every employee receives an automatic promotion.",
+      "rationale": "The review frequency is supported; an automatic promotion is not mentioned.",
+      "actual": "MIXED",
+      "reason_codes": [
+        "EXACT_MATCH",
+        "INSUFFICIENT_EVIDENCE"
+      ]
+    },
+    {
+      "id": 40,
+      "category": "compound",
+      "expected": "MIXED",
+      "claim": "Employees may contact People Operations through people@northstarlabs.example for policy questions, and the office is open on Sundays.",
+      "rationale": "The People Operations contact is supported, but Sunday office hours are not mentioned.",
+      "actual": "MIXED",
+      "reason_codes": [
+        "EXACT_MATCH",
+        "INSUFFICIENT_EVIDENCE"
+      ]
+    },
+    {
+      "id": 41,
+      "category": "multi_sentence",
+      "expected": "SUPPORTED",
+      "claim": "Employees eligible for annual leave may carry forward five unused days, which expire after March 31 of the following year.",
+      "rationale": "Supported across consecutive annual-leave sentences.",
+      "actual": "NEEDS_REVIEW",
+      "reason_codes": [
+        "RELATED_UNRESOLVED"
+      ]
+    },
+    {
+      "id": 42,
+      "category": "multi_sentence",
+      "expected": "SUPPORTED",
+      "claim": "Approved hybrid staff may claim up to ₹12,000 for a work monitor once every 24 months.",
+      "rationale": "Supported by combining eligibility, cap and eligible equipment.",
+      "actual": "NEEDS_REVIEW",
+      "reason_codes": [
+        "RELATED_UNRESOLVED"
+      ]
+    },
+    {
+      "id": 43,
+      "category": "condition",
+      "expected": "CONTRADICTED",
+      "claim": "An employee may work from another country without obtaining any written approval.",
+      "rationale": "Written approval is required before travel.",
+      "actual": "NEEDS_REVIEW",
+      "reason_codes": [
+        "RELATED_UNRESOLVED"
+      ]
+    },
+    {
+      "id": 44,
+      "category": "condition",
+      "expected": "CONTRADICTED",
+      "claim": "Employees must return their company equipment exactly 30 days after their final working day.",
+      "rationale": "The rule says by the final working day unless IT approves a different date.",
+      "actual": "NEEDS_REVIEW",
+      "reason_codes": [
+        "RELATED_UNRESOLVED"
+      ]
+    },
+    {
+      "id": 45,
+      "category": "unsupported",
+      "expected": "UNSUPPORTED",
+      "claim": "Northstar Labs was founded in 1995 and has an office on Mars.",
+      "rationale": "Neither fact is in the document.",
+      "actual": "UNSUPPORTED",
+      "reason_codes": [
+        "INSUFFICIENT_EVIDENCE"
+      ]
+    }
+  ]
+}

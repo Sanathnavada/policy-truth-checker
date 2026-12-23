@@ -1,0 +1,211 @@
+[
+  {
+    "id": "delivery",
+    "report": {
+      "verdict": "NEEDS_REVIEW",
+      "claims": [
+        {
+          "claim": "Standard shipping costs ₹150 per order.",
+          "verdict": "SUPPORTED",
+          "evidence": "Standard shipping costs ₹150 per order.",
+          "section": "Ordering and delivery",
+          "reason": "The claim matches a reference sentence after case, whitespace and ending punctuation normalization."
+        },
+        {
+          "claim": "Express shipping costs ₹150 per order.",
+          "verdict": "NEEDS_REVIEW",
+          "evidence": "Standard shipping costs ₹150 per order.",
+          "section": "Ordering and delivery",
+          "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+        },
+        {
+          "claim": "Orders above ₹2,500 qualify for free express shipping.",
+          "verdict": "NEEDS_REVIEW",
+          "evidence": "Orders above ₹2,500 qualify for free standard shipping; the offer does not apply to express shipping.",
+          "section": "Ordering and delivery",
+          "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+        },
+        {
+          "claim": "Customers should report a missing parcel within 2 days of the carrier marking it delivered.",
+          "verdict": "NEEDS_REVIEW",
+          "evidence": "Customers should report a missing parcel within 48 hours of the carrier marking it delivered.",
+          "section": "Ordering and delivery",
+          "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+        }
+      ]
+    }
+  },
+  {
+    "id": "returns",
+    "report": {
+      "verdict": "NEEDS_REVIEW",
+      "claims": [
+        {
+          "claim": "Customers may request a return within 21 days of delivery.",
+          "verdict": "SUPPORTED",
+          "evidence": "Customers may request a return within 21 days of delivery.",
+          "section": "Returns and exchanges",
+          "reason": "The claim matches a reference sentence after case, whitespace and ending punctuation normalization."
+        },
+        {
+          "claim": "Customers must request a return authorization before sending an item back.",
+          "verdict": "SUPPORTED",
+          "evidence": "Customers must request a return authorization before sending an item back.",
+          "section": "Returns and exchanges",
+          "reason": "The claim matches a reference sentence after case, whitespace and ending punctuation normalization."
+        },
+        {
+          "claim": "Return shipping is free for damaged items, and customers pay return shipping for change-of-mind returns.",
+          "verdict": "NEEDS_REVIEW",
+          "evidence": "Customers pay return shipping for change-of-mind returns.",
+          "section": "Returns and exchanges",
+          "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+        },
+        {
+          "claim": "You can return customized products without any restrictions.",
+          "verdict": "UNSUPPORTED",
+          "evidence": null,
+          "section": null,
+          "reason": "No sufficiently related passage was found; this is not proof the claim is false."
+        }
+      ]
+    }
+  },
+  {
+    "id": "refunds",
+    "report": {
+      "verdict": "NEEDS_REVIEW",
+      "claims": [
+        {
+          "claim": "Approved refunds are processed within seven business days of receipt.",
+          "verdict": "NEEDS_REVIEW",
+          "evidence": "Approved refunds are processed within 7 business days of receipt.",
+          "section": "Refunds",
+          "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+        },
+        {
+          "claim": "Refunds are issued to the original payment method, and gift cards can be redeemed for cash.",
+          "verdict": "NEEDS_REVIEW",
+          "evidence": "Refunds are issued to the original payment method.",
+          "section": "Refunds",
+          "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+        },
+        {
+          "claim": "The company sends a complimentary cinema voucher.",
+          "verdict": "UNSUPPORTED",
+          "evidence": null,
+          "section": null,
+          "reason": "No sufficiently related passage was found; this is not proof the claim is false."
+        }
+      ]
+    }
+  },
+  {
+    "id": "warranty",
+    "report": {
+      "verdict": "NEEDS_REVIEW",
+      "claims": [
+        {
+          "claim": "Electrical accessories have a 12-month warranty against manufacturing defects.",
+          "verdict": "SUPPORTED",
+          "evidence": "Electrical accessories have a 12-month warranty against manufacturing defects.",
+          "section": "Warranty and repairs",
+          "reason": "The claim matches a reference sentence after case, whitespace and ending punctuation normalization."
+        },
+        {
+          "claim": "Accidental damage is covered.",
+          "verdict": "NEEDS_REVIEW",
+          "evidence": "Accidental damage is not covered.",
+          "section": "Warranty and repairs",
+          "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+        },
+        {
+          "claim": "Customers must provide proof of purchase for a warranty claim.",
+          "verdict": "SUPPORTED",
+          "evidence": "Customers must provide proof of purchase for a warranty claim.",
+          "section": "Warranty and repairs",
+          "reason": "The claim matches a reference sentence after case, whitespace and ending punctuation normalization."
+        },
+        {
+          "claim": "Electrical accessories have a 24-month warranty against manufacturing defects.",
+          "verdict": "NEEDS_REVIEW",
+          "evidence": "Electrical accessories have a 12-month warranty against manufacturing defects.",
+          "section": "Warranty and repairs",
+          "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+        }
+      ]
+    }
+  },
+  {
+    "id": "membership",
+    "report": {
+      "verdict": "NEEDS_REVIEW",
+      "claims": [
+        {
+          "claim": "Members earn 1 point per ₹100 spent on eligible purchases.",
+          "verdict": "SUPPORTED",
+          "evidence": "Members earn 1 point per ₹100 spent on eligible purchases.",
+          "section": "Membership and vouchers",
+          "reason": "The claim matches a reference sentence after case, whitespace and ending punctuation normalization."
+        },
+        {
+          "claim": "Points expire 12 months after they are earned.",
+          "verdict": "NEEDS_REVIEW",
+          "evidence": "Points expire 6 months after they are earned.",
+          "section": "Membership and vouchers",
+          "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+        },
+        {
+          "claim": "Promotional vouchers cannot be combined with membership discounts unless the voucher terms explicitly permit it.",
+          "verdict": "SUPPORTED",
+          "evidence": "Promotional vouchers cannot be combined with membership discounts unless the voucher terms explicitly permit it.",
+          "section": "Membership and vouchers",
+          "reason": "The claim matches a reference sentence after case, whitespace and ending punctuation normalization."
+        },
+        {
+          "claim": "Customers receive free lifetime membership at partner gyms.",
+          "verdict": "UNSUPPORTED",
+          "evidence": null,
+          "section": null,
+          "reason": "No sufficiently related passage was found; this is not proof the claim is false."
+        }
+      ]
+    }
+  },
+  {
+    "id": "support",
+    "report": {
+      "verdict": "NEEDS_REVIEW",
+      "claims": [
+        {
+          "claim": "Support operates Monday through Saturday from 9 a.m. to 6 p.m. local time.",
+          "verdict": "SUPPORTED",
+          "evidence": "Support operates Monday through Saturday from 9 a.m. to 6 p.m. local time.",
+          "section": "Support and safety",
+          "reason": "The claim matches a reference sentence after case, whitespace and ending punctuation normalization."
+        },
+        {
+          "claim": "Customers can reach support through help@harborpine.example.",
+          "verdict": "SUPPORTED",
+          "evidence": "Customers can reach support through help@harborpine.example.",
+          "section": "Support and safety",
+          "reason": "The claim matches a reference sentence after case, whitespace and ending punctuation normalization."
+        },
+        {
+          "claim": "Support does ask customers for passwords.",
+          "verdict": "NEEDS_REVIEW",
+          "evidence": "Support does not ask customers for passwords.",
+          "section": "Support and safety",
+          "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+        },
+        {
+          "claim": "Our warehouse is on the Moon.",
+          "verdict": "NEEDS_REVIEW",
+          "evidence": "The dispatch team sends a tracking link when a parcel leaves the warehouse.",
+          "section": "Ordering and delivery",
+          "reason": "A related passage was found, but word overlap cannot establish support or contradiction."
+        }
+      ]
+    }
+  }
+]
