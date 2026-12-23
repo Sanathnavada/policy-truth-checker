@@ -1,0 +1,81 @@
+[
+  {
+    "name": "Supported answer — returns and refunds",
+    "answer": "Customers may request a return within 30 days of delivery.\nReturned items must be unused and in their original packaging.\nCustomers must contact support before sending an item back.\nApproved refunds are issued to the original payment method within 10 business days after the return is received.",
+    "expected_overall": "SUPPORTED",
+    "expected_claims": [
+      "SUPPORTED",
+      "SUPPORTED",
+      "SUPPORTED",
+      "SUPPORTED"
+    ]
+  },
+  {
+    "name": "Unsupported answer — benefits absent from the policy",
+    "answer": "Every purchase includes a free annual cinema subscription.\nMembers receive complimentary concert tickets.",
+    "expected_overall": "UNSUPPORTED",
+    "expected_claims": [
+      "UNSUPPORTED",
+      "UNSUPPORTED"
+    ]
+  },
+  {
+    "name": "In between — supported and unverified claims",
+    "answer": "Electronic products include a one-year warranty against manufacturing defects.\nCustomers must provide proof of purchase when requesting warranty service.\nEvery purchase includes a free annual cinema subscription.",
+    "expected_overall": "PARTIALLY_SUPPORTED",
+    "expected_claims": [
+      "SUPPORTED",
+      "SUPPORTED",
+      "UNSUPPORTED"
+    ]
+  },
+  {
+    "name": "Contradicted — a changed deadline",
+    "answer": "Customers may request a return within 60 days of delivery.",
+    "expected_overall": "UNSUPPORTED",
+    "expected_claims": [
+      "CONTRADICTED"
+    ]
+  },
+  {
+    "name": "Off-topic addition — grounded return answer plus an unrelated fact",
+    "question": "How long do I have to return my order?",
+    "answer": "Customers may request a return within 30 days of delivery. Saturn has rings.",
+    "expected_overall": "PARTIALLY_SUPPORTED",
+    "expected_claims": [
+      "SUPPORTED",
+      "UNSUPPORTED"
+    ]
+  },
+  {
+    "name": "Incomplete — supported but missing required facts",
+    "question": "What are the return deadline, item condition and contact requirements?",
+    "answer": "Customers may request a return within 30 days of delivery.",
+    "required_facts": [
+      "Customers may request a return within 30 days of delivery.",
+      "Returned items must be unused and in their original packaging.",
+      "Customers must contact support before sending an item back."
+    ],
+    "expected_overall": "SUPPORTED",
+    "expected_claims": [
+      "SUPPORTED"
+    ],
+    "expected_coverage": [
+      "COVERED",
+      "NOT_FOUND",
+      "NOT_FOUND"
+    ]
+  },
+  {
+    "name": "Paraphrase — gift card redemption",
+    "question": "Can I redeem a gift card for cash?",
+    "answer": "Gift cards cannot be redeemed for cash.",
+    "expected_overall": "NEEDS_REVIEW",
+    "expected_claims": [
+      "NEEDS_REVIEW"
+    ],
+    "expected_semantic_claims": [
+      "SUPPORTED"
+    ]
+  }
+]
